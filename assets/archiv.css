@@ -1,0 +1,142 @@
+/* Reiseübersicht */
+.archive-main{padding:clamp(2.35rem,3.8vw,4.2rem) 0 clamp(4.5rem,6.2vw,6.2rem)}
+.archive-main .section-top{margin-bottom:1.04rem;flex-wrap:wrap}
+.archive-main .section-title{gap:1.12rem}
+.archive-main h1{font-size:clamp(2.85rem,4.25vw,4.15rem);font-weight:770;letter-spacing:-.043em}
+.archive-main .flight{width:7.3rem}
+.archive-filters,.archive-status,.member-actions,.archive-place,.archive-date,.story-links,.status-text,#order{display:flex;align-items:center}
+.archive-filters{gap:.8rem}
+.archive-filters label{display:block;position:relative;margin:0;color:var(--ink);font-weight:550;min-width:0}
+.archive-filters .icon{position:absolute;inset:50% auto auto 1.07rem;transform:translateY(-50%);color:var(--slate);pointer-events:none}
+.archive-filters .i-down{left:auto;right:.88rem}
+.archive-filters :is(input,select){margin:0;height:3.1rem;line-height:1.35;padding:.65rem 1rem .65rem 2.96rem;border:1px solid #cdd9dc;border-radius:4rem;font-size:1rem;background:white}
+.archive-filters input{width:15.5rem;max-width:100%}
+.archive-filters input::placeholder{color:#5d7180}
+.archive-filters select{padding-right:2.55rem;font-weight:600;min-width:11.75rem}
+.archive-status{justify-content:space-between;font-size:1rem;color:var(--slate);margin-bottom:1.1rem;min-height:1.8rem;gap:.45rem}
+.status-text{gap:1rem;flex-wrap:wrap}
+#clear-filters,#order{color:var(--sea);font-weight:650;font-size:.96rem}
+#clear-filters:hover,#order:hover span{text-decoration:underline;text-underline-offset:.2rem}
+#order{gap:.45rem;min-height:2.25rem}
+#order .icon{width:1.16rem;height:1.16rem}
+#order.oldest .icon{transform:scaleY(-1)}
+.memory-grid{--cols:4;--gutter:clamp(1rem,1.55vw,1.55rem);display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:1.75rem var(--gutter)}
+.memory-grid.aligned{display:flex;flex-flow:row wrap}
+.memory-grid.aligned .memory{width:calc((100% - (var(--cols) - 1)*var(--gutter) - .1px)*var(--share));flex:0 0 auto}
+.memory{position:relative;min-width:0}
+.view-trip{display:flex;flex-direction:column;text-align:left;width:100%;height:100%;border-radius:1rem;background:#fff;box-shadow:0 4px 16px #0e304109,0 0 0 1px #dae4e7;transition:box-shadow .25s ease,transform .25s ease}
+.memory-pic{display:block;position:relative;width:100%;overflow:hidden;background:#d3e2e5;border-radius:1rem 1rem 0 0}
+.memory-pic img{width:100%;height:auto;object-fit:contain}
+.memory-pic img:not([src*="plakat-"]){aspect-ratio:1.5;object-fit:cover}
+.album-name{position:absolute;inset:0;display:grid;place-items:center;line-height:1.03;font:italic 780 clamp(1.5rem,2.1vw,2.4rem)/1.12 DM,Arial,sans-serif;text-transform:uppercase;text-align:center;padding:6%;color:#fff;text-shadow:0 2px 6px #041e39a6;background:linear-gradient(180deg,#032a4100,#032a4152,#032a4106);text-wrap:balance;letter-spacing:-.025em}
+.view-trip:is(:hover,:focus-visible){box-shadow:0 15px 26px #0e324115,0 0 0 1px #bcd3d2;transform:translateY(-3px)}
+.view-trip:hover strong{color:var(--sea)}
+.memory-body{flex:1;padding:1rem 1.16rem 1.12rem;width:100%;display:flex;flex-direction:column}
+.memory-body strong{color:var(--ink);font-size:clamp(1.28rem,1.55vw,1.52rem);line-height:1.16;display:block;font-weight:720;letter-spacing:-.025em;margin:0 0 .45rem;overflow-wrap:anywhere;hyphens:auto}
+.archive-date{color:var(--slate);margin-top:auto;font-size:.94rem;font-weight:510;gap:.42rem;line-height:1.38}
+.memory[data-year=later] .archive-date{color:#8e5100;font-weight:660}
+.archive-place{color:var(--sea);font-weight:645;gap:.32rem;font-size:.94rem;line-height:1.36;letter-spacing:-.005em}
+.archive-place svg,.archive-date svg{width:1.14rem;height:1.14rem}
+#empty{padding:3rem 0 2rem;text-align:center}
+#empty p{color:var(--slate);margin-top:.7rem}
+.member-actions{gap:.65rem 1.65rem;flex-wrap:wrap;margin-top:1.8rem}
+#story{width:min(90vw,37rem);background:white;max-height:min(90svh,56rem);color:var(--ink);border-radius:1.35rem;overscroll-behavior:contain}
+#story .close{position:absolute;top:.9rem;right:.9rem;background:#092939d6;width:2.6rem;height:2.6rem;color:white;z-index:1}
+#story .close:hover{background:#092939}
+.story-frame{background:#092534}
+#story .story-image{width:100%;height:auto;max-height:43svh;object-fit:contain}
+.story-inner{padding:1.7rem 2rem 2rem}
+.story-inner h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:.45rem 0 .8rem}
+.outline{font-size:1.05rem;line-height:1.6;margin-top:1rem}
+.archive-note{color:var(--slate);font-size:.95rem;background:var(--pale);border-left:3px solid var(--gold);margin-top:1.1rem;padding:.66rem .92rem}
+.story-links{gap:.7rem 1.25rem;flex-wrap:wrap;margin-top:1.5rem}
+.story-links .btn{min-height:2.95rem;font-size:.98rem;padding:.8rem 1.3rem}
+@media (max-width:72rem){
+ .archive-main .flight{width:5.7rem}
+ .archive-main .section-top{gap:1.3rem}
+ .archive-filters input{width:13.8rem}
+ .memory-body{padding:.97rem}
+}
+@media (max-width:64rem){
+ .memory-grid{--cols:3;--gutter:1.1rem;row-gap:1.45rem}
+}
+@media (max-width:57rem){
+ .archive-main .section-top{align-items:flex-start;flex-direction:column}
+ .archive-filters{width:100%}
+ .archive-filters label.query{flex:1}
+ .archive-filters input{width:100%}
+}
+@media (max-width:45rem){
+ .archive-main{padding-top:2rem}
+ .archive-main .section-title{gap:.7rem}
+ .archive-main h1{font-size:clamp(2.13rem,9vw,2.85rem)}
+ .archive-filters{gap:.58rem}
+ .archive-filters :is(input,select){font-size:1rem;height:2.91rem}
+ .archive-filters input{padding-left:2.38rem;padding-right:.55rem}
+ .archive-filters select{padding-left:.88rem;padding-right:2.12rem;min-width:0}
+ .archive-filters .icon{left:.79rem}
+ .archive-filters .i-calendar{display:none}
+ .archive-filters .i-down{left:auto;right:.6rem}
+ .archive-filters .select{width:9.55rem;flex:none}
+ .archive-main .section-top{margin-bottom:.72rem}
+ .archive-status{font-size:.92rem;margin-bottom:.75rem}
+ .status-text{gap:.1rem .75rem}
+ .archive-main .flight{width:5.74rem}
+ #clear-filters,#order{font-size:.9rem}
+ #order{flex:none}
+ .memory-grid{--cols:2;--gutter:clamp(.65rem,3.1vw,1rem);row-gap:1.1rem}
+ .memory-body{padding:.85rem .81rem .95rem}
+ .memory-body strong{font-size:clamp(1rem,3.9vw,1.29rem);letter-spacing:-.022em}
+ .memory-body .archive-date{font-size:.88rem}
+ .album-name{font-size:clamp(1rem,4.4vw,1.55rem)}
+ .story-inner{padding:1.35rem}
+ #story{width:92vw;max-height:90svh}
+ .story-links{flex-direction:column;align-items:stretch}
+ .outline{font-size:1rem}
+ .story-links .btn{font-size:.95rem}
+ .member-actions{gap:1.1rem}
+}
+@media(max-width:34rem){
+ .memory-body .archive-date svg{display:none}
+ .memory-body .archive-date{line-height:1.26;letter-spacing:-.015em}
+ .view-trip{border-radius:.72rem}
+ .memory-pic{border-radius:.72rem .72rem 0 0}
+ .memory-body{padding:.8rem .68rem}
+}
+@media(max-width:24rem){
+ .archive-filters .select{width:9.2rem}
+ .archive-filters select{padding-left:.73rem}
+ .memory-body{padding:.72rem .55rem}
+ .status-text{gap:0 .45rem}
+}
+@media(max-width:23rem){
+ .archive-filters{align-items:stretch;flex-direction:column}
+ .archive-filters .select{width:100%}
+ .archive-main .section-top{gap:.95rem}
+}
+@media(max-width:19rem){.memory-grid{--cols:1}}
+.short-when{display:none}
+@media (max-width:28rem){
+ .normal-when{display:none}
+ .short-when{display:inline}
+}
+@media (max-width:22rem){
+ .memory-body strong{font-size:.95rem}
+ .memory-body .archive-date{font-size:.875rem;letter-spacing:-.02em}
+}
+.memory[id]{scroll-margin-top:1.75rem}
+a.view-trip .memory-body strong{display:flex;align-items:center;gap:.45rem;justify-content:space-between}
+.memory-body .i-photo{width:1.13rem;height:1.13rem;color:var(--sea)}
+@media(max-width:45rem){.memory-body .i-photo{width:.92rem;height:.92rem}a.view-trip .memory-body strong{gap:.2rem}}
+@media(max-width:23.5rem){.memory-body .i-photo{display:none}}
+
+.archive-status .photo-jump{margin-left:auto;margin-right:1rem;padding:.24rem 0;font-weight:650;font-size:inherit}
+.archive-status .photo-jump .icon{width:1.13rem;height:1.13rem}
+.archive-album{flex-basis:100%;justify-content:flex-start;padding:0}
+@media(max-width:45rem){
+ .archive-status .photo-jump{margin:0 auto}
+ .archive-status .photo-jump .icon{display:none}
+ .archive-album{justify-content:center}
+ .archive-status:has(#clear-filters:not([hidden])) .photo-jump{display:none}
+}
+@media(max-width:23.5rem){.archive-status .photo-jump{display:none}}

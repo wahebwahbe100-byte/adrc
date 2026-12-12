@@ -1,0 +1,177 @@
+/* Die vier Clubreisen */
+.journey-cards .trip-card{container-type:inline-size;min-height:clamp(25rem,31.8vw,29rem);padding:clamp(1rem,1.3vw,1.25rem)}
+.journey-cards .trip-card:after{background:linear-gradient(180deg,#03233424,transparent 23%,#011e3117 31%,#011a2bc2 64%,#031f30fa 100%)}
+.trip-meta,.price-line,.open-trip,.destination-actions,.price-caption,.album-end{display:flex;align-items:center}
+.trip-meta,.price-line,.price-caption,.album-end{justify-content:space-between}
+.trip-meta{gap:.4rem}
+.trip-meta .tag{font-size:.83rem;font-weight:690;line-height:1.28;min-height:2.16rem;padding:.4rem .8rem;white-space:nowrap}
+.journey-cards .card-copy{padding:.1rem}
+.journey-cards .card-copy h3{line-height:1.1;font-size:clamp(1.56rem,12.3cqi,2.2rem);letter-spacing:-.036em}
+.trip-open:after{content:"";position:absolute;inset:0;z-index:1;cursor:pointer}
+.trip-open:focus-visible{outline:0}
+.trip-open:focus-visible:after{outline:3px solid var(--gold);outline-offset:-4px;border-radius:1.2rem}
+.journey-cards .card-copy p{color:white;min-height:2.65em;line-height:1.3;text-wrap:pretty}
+.journey-cards .calendar{line-height:1.35;justify-content:flex-start;margin-top:.7rem;font-size:.92rem}
+.price-line{border-top:1px solid #ffffff50;padding-top:.82rem;margin-top:.82rem;font-size:.86rem;color:#e8f2f5;line-height:1.2}
+.price-line strong{color:white;font-size:1.4rem;letter-spacing:-.025em;font-weight:740;margin-right:.16rem}
+.open-trip{flex:none;justify-content:center;border-radius:50%;width:2.15rem;height:2.15rem;background:var(--gold);color:var(--ink);transition:transform .23s}
+.open-trip .icon{width:1.18rem;height:1.18rem;stroke-width:2.5}
+.trip-card:has(.trip-open:is(:hover,:focus-visible)) .open-trip{transform:translateX(3px);background:white}
+@container(max-width:14.5rem){
+ .trip-meta .tag{font-size:.79rem;padding-inline:.63rem}
+ .journey-cards .card-copy p{font-size:.95rem}
+ .journey-cards .calendar{font-size:.86rem}
+ .price-line strong{font-size:1.27rem}
+}
+/* Titel, Bilder und Preis auf der jeweiligen Reiseseite */
+.destination .wrap{padding-top:calc(var(--head) + clamp(4.3rem,6.1vw,6.7rem));padding-bottom:clamp(3.35rem,4.6vw,5.1rem)}
+.destination .eyebrow{line-height:1.3}
+.destination .facts{margin-top:1.55rem}
+.destination-actions{flex-wrap:wrap;gap:.85rem;margin-top:1.7rem}
+.destination-actions .yellow .icon{transform:rotate(90deg);height:1.12rem;width:1.12rem;stroke-width:2.3}
+.destination-actions .ghost{background:#042c4270}
+.destination-actions .ghost:hover{background:white}
+.trip-reel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(.65rem,1.18vw,1.08rem);padding-top:clamp(1rem,1.85vw,1.9rem)}
+.trip-reel .photo,.trip-reel .all-pictures{aspect-ratio:1.57;width:100%;border-radius:.85rem}
+.trip-reel .photo{cursor:zoom-in}
+.trip-reel .all-pictures{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.5rem;background:var(--pale);color:var(--sea);font-size:1.04rem;letter-spacing:-.02em;font-weight:720;line-height:1.2;transition:background .22s,color .22s}
+.trip-reel .all-pictures:hover,.trip-reel .all-pictures:focus-visible{background:var(--sea);color:white}
+.all-pictures .icon{height:1.73rem;width:1.73rem}
+#programm{padding-top:clamp(2rem,4vw,4.3rem)}
+#programm .article{min-width:0}
+#programm .article h2[id]{scroll-margin-top:1.75rem}
+#programm .booking{padding:clamp(1.45rem,2.15vw,2rem);border:1px solid #deebe9}
+.price-caption{font-size:.96rem;line-height:1.3;color:var(--sea);font-weight:730;gap:.75rem;flex-wrap:wrap;margin-bottom:.6rem}
+.price-caption s{color:#597181;font-size:1.09rem;font-weight:560}
+#termin h3 span{font-size:.98rem;letter-spacing:normal;font-weight:550;white-space:nowrap}
+#termin p{margin-block:.88rem .6rem}
+#termin .fare-link{font-size:1rem;gap:.28rem}
+#termin .fare-link .icon{width:1.02rem;height:1.02rem;stroke-width:2.4}
+#termin small{margin-top:.7rem;font-size:.91rem;line-height:1.48}
+#termin .trip-contact{padding-top:.85rem;margin-top:1.1rem}
+#termin .btn{min-height:3.1rem;padding:.86rem 1rem}
+.timetable{margin-top:1.35rem;border-block:1px solid var(--line)}
+.leg{display:grid;grid-template-columns:5.5rem 1fr 2rem 1fr;gap:1rem;align-items:center;font-size:.96rem;line-height:1.5;color:var(--slate);padding:1.13rem 0}
+.leg+.leg{border-top:1px solid var(--line)}
+.leg>span,.leg .icon{color:var(--sea);font-weight:720}
+.leg b{display:block;color:var(--ink);font-size:1.02rem;font-weight:710}
+.luggage{font-size:1.29rem;margin-top:1.75rem}
+#programm .refs{margin-top:2rem;padding-top:1.15rem;border-top:1px solid var(--line)}
+.cabin-table{margin-top:1.55rem}
+.cabin-table table{border-collapse:collapse;font-size:.96rem;line-height:1.3;letter-spacing:-.01em;width:100%;font-variant-numeric:tabular-nums}
+.cabin-table caption{text-align:left;padding-bottom:1rem;font-weight:720;font-size:1.13rem}
+.cabin-table th,.cabin-table td{padding:.72rem .75rem;border-bottom:1px solid var(--line);text-align:right}
+.cabin-table th:first-child,.cabin-table .deck th{text-align:left}
+.cabin-table thead th{background:var(--ink);color:white;font-weight:640;font-size:.9rem}
+.cabin-table thead th:first-child{border-top-left-radius:.72rem}
+.cabin-table thead th:last-child{border-top-right-radius:.72rem}
+.cabin-table .deck th{background:var(--pale);font-weight:730;color:var(--sea)}
+.cabin-table td{white-space:nowrap}
+.cabin-table td:nth-child(2){color:var(--slate)}
+.cabin-table small{display:block;color:var(--slate);font-size:.835rem;font-weight:510;margin-top:.22rem}
+.cabin-table .state{display:inline-flex;align-items:center;gap:.4rem;font-size:.89em;font-weight:710}
+.cabin-table .state:before{content:'';border-radius:50%;width:.52rem;height:.52rem;background:currentColor}
+.cabin-table .free{color:var(--sea)}
+.cabin-table .taken{color:#a5363f}
+#programm .fineprint{font-size:.96rem}
+.trip-album-band{padding-block:1.1rem 3.2rem}
+.trip-album-band .album-full{margin:0;border-top:none;scroll-margin-top:0}
+.trip-album-band .album-end{gap:.8rem;margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--line);flex-wrap:wrap}
+
+@media(max-width:68rem){
+ .journey-cards .trip-card{padding:1.3rem;min-height:24.5rem}
+ .trip-reel .all-pictures{font-size:.95rem}
+ .leg{gap:.65rem;grid-template-columns:4.65rem 1fr 1.4rem 1fr;font-size:.9rem}
+ .cabin-table th,.cabin-table td{padding:.7rem .54rem}
+}
+@media(max-width:56.999rem){
+ #programm #termin{max-width:none;position:static}
+ .destination .wrap{padding-top:calc(var(--head) + 4.2rem)}
+ .trip-reel{gap:.6rem}
+ .trip-reel .photo,.trip-reel .all-pictures{aspect-ratio:1.17}
+ .trip-reel .all-pictures{font-size:.85rem}
+}
+@media(max-width:43rem){
+ .journey-cards .trip-card{min-height:clamp(22.75rem,96vw,26rem);padding:1.2rem}
+ .journey-cards .card-copy p{min-height:0}
+ .journey-cards .calendar{font-size:.94rem}
+ .trip-meta .tag{min-height:2.26rem}
+ .destination .wrap{padding-top:calc(var(--head) + 3.15rem);padding-bottom:2.4rem}
+ .destination .facts{margin-top:1.14rem}
+ .destination-actions{gap:.58rem;margin-top:1.4rem}
+ .destination-actions .btn{padding:.79rem 1rem;min-height:2.97rem;font-size:.92rem;gap:.42rem}
+ .trip-reel{grid-template-columns:repeat(3,minmax(0,1fr));gap:.54rem}
+ .trip-reel .photo,.trip-reel .all-pictures{aspect-ratio:1.42;border-radius:.68rem}
+ .trip-reel .all-pictures{font-size:clamp(.79rem,3.4vw,1rem);gap:.33rem}
+ .all-pictures .icon{height:1.35rem;width:1.35rem}
+ #programm{gap:1.7rem}
+ #programm .article h2{font-size:clamp(1.73rem,7.3vw,2.05rem)}
+ #programm .article h2:not(:first-of-type){margin-top:2.2rem}
+ .leg{grid-template-columns:1fr 1rem 1fr;gap:.3rem .66rem;font-size:.88rem}
+ .leg>span{grid-column:1/-1}
+ .leg b{font-size:.96rem}
+ .leg .icon{height:1.1rem;width:1.1rem}
+ .cabin-table table{font-size:.85rem}
+ .cabin-table th,.cabin-table td{padding:.65rem .32rem}
+ .cabin-table small{font-size:.75rem}
+ .cabin-table thead th{font-size:.765rem;padding-block:.76rem}
+ .cabin-table .state{gap:.24rem}
+ .cabin-table .state:before{width:.42rem;height:.42rem}
+ .trip-album-band .album-end{font-size:.96rem;gap:.6rem}
+ .trip-album-band .album-end .text-btn{font-size:.92rem}
+ .trip-album-band .album-end [target]{order:2;width:100%;justify-content:flex-start}
+}
+@media(max-width:24.5rem){
+ .destination-actions .btn{padding-inline:.82rem;gap:.34rem;font-size:.885rem}
+ .leg{font-size:.795rem;gap:.36rem}
+ .leg b{font-size:.9rem}
+ #programm #termin{padding:1.2rem}
+ .cabin-table th,.cabin-table td{padding-inline:.24rem}
+ .cabin-table table{font-size:.8rem}
+ .cabin-table thead th,.cabin-table small{font-size:.72rem}
+}
+@media(max-width:21.5rem){
+ .destination-actions .btn{font-size:.82rem;padding-inline:.64rem}
+ .destination-actions .btn .icon{width:.99rem}
+ .trip-reel .all-pictures{font-size:.74rem;gap:.15rem}
+ .leg{font-size:.75rem}
+ .cabin-table .state:before{display:none}
+}
+@media(prefers-reduced-motion:reduce){.open-trip,.all-pictures{transition:none}}
+
+
+.journey-cards .open-trip{width:2.36rem;height:2.36rem}
+.journey-cards .price-line{gap:.65rem}
+.journey-cards .price-line strong{font-size:clamp(1.2rem,8.35cqi,1.5rem);white-space:nowrap;line-height:1.16}
+.destination-actions .price-jump{white-space:nowrap}
+/* Die Preiskarte bleibt beim Lesen des Programms unter der Navigation. */
+@media screen and (min-width:57rem){
+ #programm #termin{
+  --gap:clamp(.8rem,2.4vh,1.65rem);
+  position:sticky;align-self:start;top:calc(var(--head) + var(--gap));
+  max-height:calc(100vh - var(--head) - 2 * var(--gap));
+  max-height:calc(100dvh - var(--head) - 2 * var(--gap));
+  overflow-y:auto;scrollbar-width:thin;scrollbar-color:#88aaa6 transparent;
+  scroll-margin-top:var(--gap)
+ }
+}
+@media screen and (min-width:57rem) and (max-height:51rem){
+ #programm #termin{padding:1.32rem 1.45rem}
+ #termin p{margin-block:.75rem .54rem;line-height:1.47}
+ #termin small{margin-top:.64rem;line-height:1.42}
+ #termin .btn{min-height:2.9rem;margin-top:.67rem;padding-block:.72rem}
+ #termin .trip-contact{padding-top:.58rem;margin-top:.75rem}
+}
+@media screen and (min-width:57rem) and (max-height:44rem){
+ #programm #termin{padding:1.1rem 1.24rem;--gap:.75rem}
+ #termin p{font-size:.96rem;line-height:1.4;margin-block:.6rem .5rem}
+ #termin small{font-size:.875rem;line-height:1.4}
+ #termin .trip-contact{margin-top:.66rem;padding-top:.32rem}
+}
+@media(max-width:43rem){
+ .destination-actions .btn{flex:1 0 auto}
+}
+@media(max-width:22rem){
+ .destination-actions .btn{padding-inline:.46rem}
+ .destination-actions .price-jump .icon{display:none}
+}

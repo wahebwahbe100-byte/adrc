@@ -1,0 +1,109 @@
+/* Reisearchiv – Programme und Fotoalben */
+.album-page main{padding-top:0}
+.recollection{padding-block:clamp(1.35rem,2.1vw,2rem) 4rem}
+.trip-back,.trip-back a{display:flex;align-items:center;gap:.45rem}
+.trip-back{color:var(--slate);font-size:.96rem;font-weight:550;gap:.85rem}
+.trip-back a{font-weight:720;color:var(--sea)}
+.trip-back .icon{width:1.04rem;height:1.04rem;stroke-width:2.6}
+.trip-back a:hover{text-decoration:underline;text-underline-offset:.25rem}
+.trip-back span[aria-hidden]{color:#8e9ca4}
+.album-intro{display:flex;gap:2rem;align-items:center;justify-content:space-between;margin:1.05rem 0 1.8rem}
+.album-intro h1{font-size:clamp(3rem,4.6vw,4.75rem);letter-spacing:-.046em}
+.album-intro p{font-size:clamp(1.06rem,1.38vw,1.34rem);color:var(--slate);max-width:49em;line-height:1.44;margin-top:.6rem;text-wrap:pretty}
+.album-intro .btn{align-self:flex-end;padding:.8rem 1.35rem;min-height:3.1rem}
+.collage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(.35rem,.68vw,.65rem);aspect-ratio:2.8;border-radius:1.32rem;overflow:hidden}
+.collage .photo{border-radius:0;min-height:0}
+.collage .photo:first-child{grid-area:1/1/3/3}
+.collage .photo:nth-child(n+6){display:none}
+.collage .photo:focus-visible{outline:4px solid var(--gold);outline-offset:-4px;z-index:1}
+.collage.posters{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;aspect-ratio:auto}
+.collage.posters .photo{grid-area:auto;background:var(--pale)}
+.collage.posters img{object-fit:contain;aspect-ratio:1.5;height:auto;width:100%}
+.route-facts{display:grid;grid-template-columns:auto auto auto auto;gap:1.5rem;align-items:start;justify-content:space-between;padding:1.72rem .18rem 1.85rem;border-bottom:1px solid var(--line)}
+.route-facts>div{display:flex;align-items:flex-start;gap:.88rem}
+.route-facts .icon{width:1.58rem;height:1.58rem;color:var(--sea);margin-top:.18rem}
+.route-facts dt,.recollection-summary dt{font-size:.92rem;color:var(--slate)}
+.route-facts dd,.recollection-summary dd{font-weight:710;line-height:1.38;font-size:1.09rem;margin-top:.12rem}
+.archive-note{display:flex;gap:.8rem;align-items:flex-start;margin-top:1.45rem;color:var(--slate);font-size:.98rem}
+.archive-note .icon{margin-top:.13rem;color:var(--sea)}
+.album-details{display:grid;grid-template-columns:minmax(0,1fr) clamp(20rem,27vw,24rem);gap:clamp(3rem,7vw,7.5rem);margin-top:clamp(2rem,4.1vw,4rem);align-items:start}
+.route-copy h2{font-size:clamp(2rem,2.6vw,2.64rem);margin-bottom:1.9rem}
+.route-copy h3{font-size:clamp(1.25rem,1.6vw,1.45rem);line-height:1.22;margin-bottom:.61rem}
+.route-copy p,.included ul{color:var(--slate);font-size:1.06rem;line-height:1.73}
+.route-steps{list-style:none;padding:0}
+.route-steps li{position:relative;padding:0 0 1.85rem 2.3rem}
+.route-steps li::before{content:"";position:absolute;top:.35rem;left:.12rem;width:.97rem;height:.97rem;background:var(--gold);border-radius:50%;border:3px solid var(--sea)}
+.route-steps li:not(:last-child)::after{content:"";position:absolute;top:1.3rem;bottom:-.36rem;left:.55rem;width:2px;background:#cbe1df}
+.route-steps li:last-child{padding-bottom:0}
+.included,.album-more{margin-top:2.5rem;padding-top:2.3rem;border-top:1px solid var(--line)}
+.included{display:grid;grid-template-columns:1fr 1fr;column-gap:2.6rem}
+.included h2{grid-column:1/-1}
+.included h3{font-size:1.2rem}
+.included ul{padding-left:1.16rem;font-size:1rem}
+.included li+li{margin-top:.55rem}
+.included li::marker{color:var(--sea)}
+.album-more h2{margin-bottom:1rem}
+.album-more>div{display:flex;flex-wrap:wrap;gap:.25rem 1.8rem}
+.album-more .text-btn{justify-content:flex-start;text-align:left}
+.recollection-summary{padding:clamp(1.4rem,2.2vw,2rem);background:var(--pale);border-radius:1.32rem;position:sticky;top:calc(var(--head) + 1.5rem)}
+.recollection-summary h2{font-size:1.67rem;margin-bottom:1.4rem}
+.recollection-summary dl>div:not(.old-fare){display:flex;align-items:baseline;gap:1rem;justify-content:space-between;margin:.65rem 0}
+.recollection-summary dd{font-size:1rem;text-align:right}
+.recollection-summary .old-fare{padding-top:1.25rem;margin-top:1.25rem;border-top:1px solid #d2e3e1}
+.old-fare dd{font-size:.96rem;font-weight:530;text-align:left}
+.old-fare strong{font-size:1.97rem;letter-spacing:-.045em;margin-right:.27rem}
+.recollection-summary p{margin:1rem 0 1.4rem;color:var(--slate);font-size:.97rem}
+.recollection-summary a{width:100%;padding-inline:.6rem}
+.recollection-summary .text-btn{margin-top:.92rem;font-size:.95rem}
+.album-end{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.6rem}
+.album-end .icon{width:1.05rem}
+@media(max-height:43rem){.recollection-summary{position:static}}
+@media(max-width:64rem){
+ .route-facts{gap:1rem}
+ .route-facts>div{gap:.65rem}
+ .route-facts dd{font-size:1rem}
+ .route-facts .icon{width:1.34rem;height:1.34rem}
+ .album-details{gap:2.2rem;grid-template-columns:minmax(0,1fr) 18.4rem}
+ .included{grid-template-columns:1fr}
+ .included div+div{margin-top:1.6rem}
+ .collage{aspect-ratio:2.45}
+}
+@media(max-width:53rem){
+ .route-facts{grid-template-columns:1.14fr 1fr;gap:1rem 1.5rem}
+ .album-details{display:flex;flex-direction:column;align-items:stretch}
+ .recollection-summary{position:static}
+ .album-intro{gap:.8rem}
+ .album-intro .btn{min-height:2.8rem;font-size:.94rem;padding-inline:1.1rem}
+ .collage{aspect-ratio:2}
+}
+@media(max-width:42rem){
+ .recollection{position:relative;display:grid;grid-template-columns:minmax(0,1fr);padding-block:1.05rem 2rem}
+ .trip-back{font-size:.92rem}
+ .album-intro,.album-intro>div{display:contents}
+ .album-intro h1{font-size:clamp(2.15rem,9.3vw,3.2rem);margin:.86rem 0 .4rem;line-height:1.04;overflow-wrap:anywhere}
+ .album-intro p{font-size:1.03rem;margin:0 0 1.15rem}
+ .album-intro .btn{grid-column:1;grid-row:5;justify-self:start;margin:.77rem 0 0;min-height:2.5rem;padding:.58rem 1rem;font-size:.91rem;gap:.45rem}
+ .album-intro .btn .icon{width:1.1rem;height:1.1rem}
+ .collage,.collage.posters{grid-column:1;grid-row:4;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:2fr 1fr;aspect-ratio:1.15;border-radius:1rem;gap:.31rem}
+ .collage .photo:first-child{grid-area:1/1/2/3}
+ .collage .photo:nth-child(n+4){display:none}
+ .collage.posters{aspect-ratio:auto;grid-template-rows:auto auto}
+ .route-facts{grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);gap:1.05rem .8rem;padding:1.32rem 0}
+ .route-facts>div{gap:.47rem}
+ .route-facts dt{font-size:.82rem}
+ .route-facts dd{font-size:.92rem;line-height:1.3;overflow-wrap:anywhere}
+ .route-facts .icon{width:1.13rem;height:1.13rem;margin-top:.12rem}
+ .archive-note{font-size:.9rem}
+ .route-copy h2{margin-bottom:1.4rem;font-size:1.85rem}
+ .route-copy h3{font-size:1.2rem}
+ .route-copy p,.included ul{font-size:1rem}
+ .route-steps li{padding-left:1.65rem}
+ .included,.album-more{padding-top:1.9rem;margin-top:1.8rem}
+ .album-more h2{margin-bottom:.8rem}
+ .album-end{margin-top:2rem}
+}
+@media(max-width:22rem){
+ .route-facts .icon{display:none}
+ .album-intro h1{font-size:2rem}
+}
+@media(forced-colors:active){.route-steps li:before{border-color:CanvasText}}

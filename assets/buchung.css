@@ -1,0 +1,194 @@
+/* Buchung */
+.booking-page{background:#f4f8f8}
+.booking-cover .wrap{padding-top:calc(var(--head) + 2.8rem);padding-bottom:3.85rem}
+.booking-cover h1{font-size:clamp(3.2rem,4.6vw,5.3rem);margin-block:.16em}
+.booking-cover p:not(.eyebrow){font-size:1.13rem}
+.booking-cover .panorama{object-position:77% 67%}
+.booking-wrap{max-width:71.5rem;padding-block:0 clamp(3rem,5vw,5rem)}
+#booking-flow{position:relative;margin-top:-1.6rem;scroll-margin-top:1.3rem}
+.steps{padding:1.45rem clamp(1.6rem,6.6vw,6.5rem);list-style:none;background:#fff;border:1px solid #e1eaeb;box-shadow:0 .4rem 1.7rem #072b3810;border-radius:1.2rem;display:flex;align-items:center;margin-bottom:1.7rem}
+.steps li,.steps button{display:flex;align-items:center}
+.steps li:not(:last-child){flex:1}
+.steps li:not(:last-child):after{content:'';flex:1;height:1px;background:#d3dfe2;margin:0 clamp(.5rem,2.4vw,2.4rem)}
+.steps li.done:after{background:var(--sea)}
+.steps button{gap:.65rem;line-height:1.25;font-weight:690}
+.steps button:disabled{color:#596e79;cursor:default}
+.steps button span{display:grid;place-items:center;width:2rem;height:2rem;background:#edf2f2;border-radius:50%;font-weight:730;font-size:.96rem}
+.steps [aria-current] span{background:var(--gold);color:var(--ink)}
+.steps .done span{background:var(--sea);color:white;font-size:0}
+.steps .done span:after{content:'';border:solid white;border-width:0 2px 2px 0;width:7px;height:13px;transform:translateY(-1px) rotate(45deg)}
+.steps .done button:hover{color:var(--sea)}
+.booking-layout{display:grid;gap:clamp(1.25rem,2.3vw,2rem);grid-template-columns:minmax(0,1.98fr) minmax(18.5rem,1fr);align-items:start}
+#buchung,.ticket{border-radius:1.22rem;background:white;border:1px solid #dfe9eb;box-shadow:0 6px 24px #02293c05;min-width:0}
+#buchung{margin:0;padding:clamp(1.5rem,2.6vw,2.45rem)}
+.panel-head,.sign-head,.form-buttons,.form-options,.ticket dl div,.total,.ticket-top,.form-options div,.captcha-tools{display:flex;align-items:center;justify-content:space-between;gap:.85rem}
+.panel-head{margin-bottom:1.45rem;flex-wrap:wrap}
+.panel-head h2{font-size:clamp(1.8rem,2.35vw,2.25rem);outline:none}
+#buchung h3,.assistance h3{font-size:1.22rem}
+#buchung h3{margin:1.85rem 0 .85rem}
+#buchung i{font-style:normal;color:var(--sea)}
+#buchung small,.form-options,.hint,.explain,.privacy,.assistance p{font-size:.92rem;font-weight:460;color:var(--slate);line-height:1.55}
+.explain{font-size:1rem;margin:0 0 1.2rem}
+.panel-head+.explain{margin-top:-.6rem}
+.hint{margin:.5rem 0 0}
+#buchung label,#buchung legend{display:block;font-weight:685;font-size:.985rem;line-height:1.42;padding:0;margin:0}
+#buchung fieldset{border:0;padding:0;min-width:0}
+#buchung :is(select,textarea,input:not([type=checkbox],[type=radio])){background-color:white;padding-block:.85rem;line-height:1.4;margin-top:.46rem;border:1px solid #bbcbcf;border-radius:.72rem;color:var(--ink);font-weight:460}
+#buchung ::placeholder{color:#657986}
+#buchung :is(select,input,textarea,canvas){scroll-margin-top:2.5rem}
+#buchung .space{margin-top:1.4rem}
+.double,.participants,.date-row,#blocks,.captcha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;align-items:end}
+.street{grid-template-columns:1.8fr 1fr}
+.town{grid-template-columns:1fr 1.8fr}
+.date-row{grid-template-columns:1fr 1fr 1.4fr;gap:.4rem}
+.date-row input{min-width:0;text-align:center;padding-inline:.15rem}
+.pick,.money{display:block;position:relative}
+.pick:after{content:'';display:block;width:.54rem;height:.54rem;position:absolute;top:calc(50% - .38rem);right:1.35rem;transform:rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0;pointer-events:none}
+.outline{fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;width:1.35rem;height:1.35rem;flex:none}
+.with-icon .outline,.money span{position:absolute;top:50%;transform:translateY(-50%);pointer-events:none}
+.with-icon svg{left:1rem;color:var(--sea)}
+.with-icon select{padding-left:3rem}
+.money span{right:1.1rem;color:var(--slate);font-weight:690}
+.money input{padding-right:2.7rem}
+.participants{grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:.48rem;align-items:stretch}
+#buchung input:is([type=checkbox],[type=radio]){width:1.13rem;height:1.13rem;flex:none;accent-color:var(--sea);margin:.12rem 0 0;padding:0;cursor:pointer}
+#buchung .participants label{display:flex;gap:.5rem;align-items:center;justify-content:center;cursor:pointer;padding:1.04rem .4rem;border:1px solid #bbcbcf;border-radius:.77rem;line-height:1.28;font-weight:625;font-size:.95rem;transition:background .16s;position:relative}
+.participants label .outline{color:var(--sea);height:1.48rem;width:1.48rem}
+#buchung .participants input{margin:0;width:1rem;height:1rem}
+#buchung .participants label:is(:hover,:has(:checked)){border-color:var(--sea);background:#eff9f6}
+#buchung .participants label:has(:checked){box-shadow:inset 0 0 0 1px var(--sea);color:#075852}
+#buchung .tick{display:flex;gap:.74rem;align-items:flex-start;font-weight:500;cursor:pointer;line-height:1.49}
+#buchung .whats{align-self:end;padding-block:.85rem}
+#buchung .whats input{margin-top:.17rem}
+.counter{display:block;text-align:right}
+#blocks{margin-top:.84rem;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.85rem}
+#blocks label{font-size:.9rem}
+#blocks input{font-variant-numeric:tabular-nums;padding-inline:.65rem;text-transform:uppercase}
+.files{align-items:end}
+#buchung .files input{font-size:.91rem;overflow:hidden;text-overflow:ellipsis;padding-inline:.7rem;border-style:dashed;background:#f8fbfb;cursor:pointer}
+#buchung .files input::file-selector-button{display:block;border:0;border-radius:.42rem;background:#e1f1ed;color:var(--sea);font-weight:680;cursor:pointer;padding:.6rem .8rem;margin-bottom:.6rem}
+#buchung .files input:hover::file-selector-button{background:#d5e9e4}
+.terms{display:grid;gap:1rem}
+.terms a,.privacy a,.hint a,#contact-option p a,#error a,#send-info a{color:var(--sea);text-decoration:underline;text-underline-offset:.18em;font-weight:655}
+.review{padding:0 1.25rem;background:#f4f8f8;border-radius:.85rem}
+.review div{padding:1rem 0}
+.review div+div{border-top:1px solid #d6e2e4}
+.review p{white-space:pre-line;overflow-wrap:anywhere;line-height:1.5;margin-top:.35rem;color:#364f5d}
+.edit{color:var(--sea);font-weight:680;font-size:.95rem}
+.edit:hover,.form-options :is(button,a):hover{text-decoration:underline;text-underline-offset:.22rem}
+.review button{float:right}
+.sign-head{margin:1.85rem 0 .45rem}
+#buchung .sign-head h3{margin:0}
+#signature{display:block;width:100%;height:auto;background:white;border:1px dashed #88a6ab;touch-action:none;cursor:crosshair;border-radius:.8rem;margin-top:.6rem}
+.captcha{grid-template-columns:150px minmax(0,13rem);align-items:center}
+#buchung .captcha input{margin-top:0}
+.captcha img{background:#f2f7f7;border-radius:.4rem}
+.captcha-tools{justify-content:flex-start;gap:1.25rem;margin-top:.45rem}
+.privacy{background:var(--pale);padding:.92rem 1rem;margin-top:1.35rem;border-radius:.8rem}
+#buchung [aria-invalid="true"]{outline:2px solid #b12837;outline-offset:1px}
+#error,#send-info{font-size:1rem;line-height:1.5;padding:.95rem 1.1rem;border-radius:.8rem;font-weight:580;margin-top:1.4rem}
+#error{background:#fff0ee;color:#95272b;margin-top:.75rem;font-size:.95rem}
+#buchung:has(#contact-option:not([hidden])){grid-column:1/-1}
+#contact-option{max-width:42rem}
+#send-info{background:var(--pale)}
+#contact-option p{margin-bottom:1.12rem}
+.form-buttons{margin-top:1.5rem;padding-top:1.45rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.form-buttons .yellow{margin-left:auto}
+.form-buttons .btn{min-height:3.17rem}
+.form-buttons .btn:disabled{opacity:.6;cursor:wait}
+.form-options{margin-top:1.5rem;flex-wrap:wrap}
+.form-options div{gap:1.35rem}
+.form-options button{min-height:2.7rem}
+.booking-side{position:sticky;top:calc(var(--head) + 1.5rem)}
+.ticket{overflow:hidden}
+.ticket-top{padding:1.25rem 1.6rem;justify-content:flex-start;color:white;background:var(--navy);font-size:1.25rem;font-weight:710;letter-spacing:-.02em;gap:.75rem}
+.ticket-top svg{color:var(--gold);width:1.55rem;height:1.55rem}
+.ticket dl{padding:1.25rem 1.6rem 1.35rem;display:grid;gap:.85rem;font-size:.97rem}
+.ticket dt{color:var(--slate)}
+.ticket dd{text-align:right;font-weight:650;overflow-wrap:anywhere}
+.total{position:relative;border-top:1.6px dashed #c3d2d6;padding:1.35rem 1.6rem;line-height:1.25;font-weight:680;flex-wrap:wrap}
+.total:before,.total:after{content:'';position:absolute;border-radius:50%;width:1.24rem;height:1.24rem;top:-.67rem;background:#f4f8f8;box-shadow:inset 0 0 0 1px #dfe9eb}
+.total:before{left:-.65rem}
+.total:after{right:-.65rem}
+.total strong{font-size:1.45rem;color:var(--sea);letter-spacing:-.025em}
+.assistance{padding:1.75rem 1rem .75rem}
+.assistance p{margin-top:.65rem;font-size:.98rem}
+.assistance a{padding:.75rem 0}
+@media(min-width:53.001rem) and (max-width:72rem){
+ .booking-layout{grid-template-columns:minmax(0,1.9fr) minmax(16.5rem,1fr);gap:1.2rem}
+ .ticket dl,.total,.ticket-top{padding-inline:1.15rem;font-size:.94rem}
+ #buchung .participants label{flex-direction:column;gap:.45rem;font-size:.9rem;padding-block:.9rem}
+ #buchung .participants input{position:absolute;top:.62rem;right:.62rem}
+ .participants label .outline{margin:.25rem auto 0}
+ .double{gap:.8rem}
+}
+@media(max-width:53rem){
+ .booking-layout{grid-template-columns:minmax(0,1fr)}
+ .booking-side{position:static;display:grid;grid-template-columns:1.1fr 1fr;gap:.9rem}
+ .steps{padding:1.25rem 1.5rem}
+ .steps button{font-size:.92rem;gap:.5rem}
+ .steps li:not(:last-child):after{margin:0 .7rem}
+}
+@media(max-width:43rem){
+ body .booking-cover{--view:clamp(12.5rem,52vw,16rem)}
+ body .booking-cover .wrap{padding-top:calc(var(--view) - 2rem);padding-bottom:3.15rem}
+ .booking-cover h1{font-size:clamp(2rem,9.5vw,3rem)}
+ .booking-cover p:not(.eyebrow){font-size:1rem}
+ #booking-flow{margin-top:-1.65rem;scroll-margin-top:.75rem}
+ .steps{margin-bottom:.9rem;align-items:flex-start;padding:1.05rem .35rem;border-radius:1rem}
+ .steps li,.steps li:not(:last-child){position:relative;display:block;flex:1;min-width:0}
+ .steps li:not(:last-child):after{position:absolute;top:.88rem;margin:0;left:calc(50% + 1.14rem);width:calc(100% - 2.28rem);height:2px}
+ .steps button{flex-direction:column;gap:.44rem;font-size:clamp(.65rem,2.91vw,.9rem);width:100%;letter-spacing:-.025em}
+ .steps button span{width:1.8rem;height:1.8rem;font-size:.91rem}
+ .booking-side{display:block}
+ .booking-layout{gap:1.05rem}
+ #buchung{padding:1.4rem clamp(1rem,4vw,1.65rem);border-radius:1rem}
+ .panel-head{margin-bottom:1.4rem;gap:.38rem}
+ .panel-head h2{font-size:1.58rem}
+ #buchung .panel-head small{font-size:.79rem}
+ #buchung label,#buchung legend{font-size:.95rem}
+ .participants{gap:.53rem}
+ #buchung .participants label{flex-direction:column;gap:.4rem;font-size:clamp(.71rem,3.2vw,.91rem);padding:.85rem .14rem}
+ .participants label .outline{height:1.4rem;width:1.4rem}
+ #buchung .participants input{position:absolute;top:.4rem;right:.4rem;width:.79rem;height:.79rem}
+ .double{grid-template-columns:minmax(0,1fr);gap:1.15rem}
+ #buchung .space{margin-top:1.18rem}
+ #buchung .whats{padding:.15rem 0}
+ .ticket dl,.total,.ticket-top{padding-inline:1.27rem}
+ .form-options{margin-top:.3rem;gap:.55rem;font-size:.89rem}
+ .form-buttons .btn{font-size:.95rem;padding-inline:1.05rem}
+ .captcha{grid-template-columns:1fr;gap:.6rem}
+ #send{flex:1 1 11rem}
+ #buchung small{font-size:.86rem}
+ .review{padding:0 .92rem}
+}
+@media(max-width:23rem){
+ .booking-wrap{width:93%}
+ #buchung .participants input{position:static}
+ #buchung .participants .outline{display:none}
+ .form-buttons{gap:.5rem}
+ .form-buttons .btn{padding-inline:.82rem}
+}
+@media print{
+ #kopf,.booking-cover,.steps,.form-buttons,.form-options,footer,.assistance,.edit,.captcha,.captcha-tools,#captcha-info,#error,#send-info{display:none!important}
+ .booking-layout,.booking-side,#buchung .panel[hidden]{display:block!important}
+ .booking-side{position:static}
+ .booking-wrap{width:100%}
+ #booking-flow{margin:0}
+ #buchung{padding:0;border:0}
+ .panel+.panel{break-before:page}
+ .panel-head,.double,.tick,fieldset{break-inside:avoid}
+ .ticket{margin-top:1.1rem}
+ .ticket-top{background:white;color:black}
+}
+
+.trip-date{display:flex;align-items:center;gap:.48rem;color:var(--sea);font-size:.955rem;font-weight:650;margin-top:.7rem}
+.trip-date svg{width:1.15rem;height:1.15rem}
+.new-departure{padding:1.1rem 1.15rem;background:#edf6f5;border-radius:.9rem;margin-top:1.1rem}
+.new-departure p{font-size:.95rem;line-height:1.5;margin:0 0 .92rem}
+.new-departure a{color:var(--sea);text-decoration:underline;text-underline-offset:.18rem;font-weight:680;display:block;margin-top:.25rem}
+#date-hint{margin:.5rem 0 0;color:var(--slate);font-size:.9rem}
+#departure{display:block;min-width:0;width:100%;max-width:100%;min-height:3.1rem}
+#departure::-webkit-date-and-time-value{text-align:left}
+
+#price-help.old-rate{padding:.75rem .9rem;border-radius:.72rem;background:#fff5d4;color:#614708}
