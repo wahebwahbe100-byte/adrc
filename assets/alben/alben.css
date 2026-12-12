@@ -1,0 +1,107 @@
+/* Alle verfügbaren Reisebilder, nach Clubalbum geordnet */
+.photo-catalog{padding-block:clamp(2rem,4vw,4rem) clamp(3rem,7vw,6.65rem)}
+.catalog-header,.album-strip,.album-bottom,.album-cover-title{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.catalog-header{margin-bottom:2.1rem}
+.catalog-header h2,#album-back{margin-right:auto}
+.catalog-header h2{font-size:clamp(2rem,3.55vw,3rem)}
+.catalog-header .btn{min-height:3.18rem;padding:.74rem 1.28rem}
+.album-select{display:block;position:relative;max-width:100%}
+.album-select:after{content:"";position:absolute;right:1.42rem;top:calc(50% - .38rem);border:solid var(--sea);border-width:0 2px 2px 0;transform:rotate(45deg);width:.55rem;height:.55rem;pointer-events:none}
+.album-select select{background:white;color:var(--ink);font-weight:620;font-size:1rem;appearance:none;border:1px solid #b5c5ce;padding:.75rem 3.2rem .75rem 1.22rem;border-radius:4rem;line-height:1.32;width:100%;min-height:3.18rem}
+.album-select select:focus-visible{outline:3px solid #1485b8;outline-offset:3px}
+.album-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2rem clamp(1.05rem,2vw,2.1rem)}
+.album-cover{display:block;min-width:0;border-radius:1rem}
+.album-tile{position:relative;border-radius:1.05rem;overflow:hidden;background:var(--pale);aspect-ratio:1.54}
+.album-tile img{object-fit:cover;height:100%;width:100%;transition:transform .4s}
+.album-tile span{display:inline-flex;gap:.45rem;align-items:center;position:absolute;bottom:.87rem;left:.88rem;background:#072539e8;color:white;border-radius:3rem;padding:.4rem .82rem;font-size:.885rem;font-weight:630;line-height:1.35}
+.album-tile .icon{width:1.04rem;height:1.04rem}
+.album-cover-title{padding:.96rem .1rem 0}
+.album-cover-title h3{font-size:clamp(1.25rem,1.81vw,1.55rem);text-wrap:pretty;overflow-wrap:anywhere;line-height:1.2}
+.album-cover-title p{font-size:1rem;color:var(--slate);line-height:1.42;margin-top:.28rem}
+.album-cover-title .icon{width:1.2rem;height:1.2rem;color:var(--sea);stroke-width:2.25;transition:transform .25s}
+.album-cover:is(:hover,:focus-visible) .album-tile img{transform:scale(1.04)}
+.album-cover:is(:hover,:focus-visible) h3{color:var(--sea)}
+.album-cover:is(:hover,:focus-visible) .album-cover-title .icon{transform:translateX(.15rem)}
+.album-full{margin-top:3rem;border-top:1px solid var(--line);scroll-margin-top:.25rem}
+.album-strip{padding:1.25rem 0 1.32rem;position:sticky;top:calc(var(--head) - 1px);background:white;z-index:3;gap:1rem}
+.album-strip h2,.album-strip h3{font-size:clamp(1.6rem,2.32vw,2.3rem);display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1.1rem;min-width:0;line-height:1.18}
+.album-strip .text-btn{flex:none}
+.album-total{display:block;font-weight:560;font-size:1rem;letter-spacing:0;color:var(--slate)}
+.album-bottom,.moments .album-end{margin-top:1.6rem;padding-top:1rem;border-top:1px solid var(--line)}
+.catalog-results section+section{margin-top:2.1rem}
+.catalog-results section:first-child{margin-top:0}
+.photo-catalog.showing .catalog-header{margin-bottom:0}
+.full-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.65rem,1vw,1.1rem)}
+.full-grid .photo{width:100%;aspect-ratio:1.38;border-radius:.83rem;scroll-margin-top:calc(var(--head) + 6rem);cursor:zoom-in}
+.full-grid .photo.art{background:#edf3f3}
+.full-grid .photo.art img{object-fit:contain;transform:none}
+.full-grid .photo:focus-visible{outline-offset:2px}
+.full-grid .photo.art:is(:hover,:focus-visible){box-shadow:0 0 0 2px var(--sea)}
+.full-grid .photo img{transition:transform .3s ease}
+.album-page .album-details{scroll-margin-top:1.45rem}
+.album-page .viewer figure,.viewer figure{min-width:0;max-width:100%}
+.viewer figure img{max-width:100%;width:auto;min-width:0;max-height:65svh;min-height:0}
+.viewer .close{top:.2rem}
+.viewer figcaption{line-height:1.4;text-wrap:pretty}
+@media(min-width:57rem){.viewer figure img{min-width:min(65vw,47rem);object-fit:contain}}
+@media(max-width:65rem){
+ .full-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .album-directory{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .album-strip{padding-block:1.12rem}
+ .catalog-header{flex-wrap:wrap}
+ .album-select select{max-width:17rem}
+}
+@media(max-width:53rem){
+ .full-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .catalog-header{gap:.9rem}
+ .catalog-header h2{width:100%;margin-bottom:.25rem}
+ .catalog-header .btn{font-size:.94rem}
+}
+@media(max-width:42rem){
+ .photo-catalog{padding-top:1.55rem}
+ .album-directory{gap:1.5rem .85rem}
+ .album-tile{border-radius:.85rem;aspect-ratio:1.15}
+ .album-tile span{bottom:.53rem;left:.53rem;font-size:.765rem;padding:.33rem .52rem;gap:.34rem}
+ .album-tile .icon{width:.9rem;height:.9rem}
+ .album-cover-title{padding:.69rem 0 0}
+ .album-cover-title h3{font-size:clamp(1.06rem,4.6vw,1.32rem);hyphens:auto}
+ .album-cover-title p{font-size:.87rem;margin-top:.2rem;line-height:1.34}
+ .album-cover-title .icon{display:none}
+ .catalog-header{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:.9rem .6rem;margin-bottom:1.35rem}
+ .catalog-header h2{grid-column:span 2;font-size:1.87rem}
+ .catalog-header .btn{font-size:.85rem;gap:.3rem;min-height:2.85rem;padding:.56rem .8rem}
+ .catalog-header .btn .icon{width:1.06rem;height:1.06rem}
+ .album-select select{min-height:2.85rem;max-width:none;padding:.58rem 1.8rem .58rem .82rem;font-size:.89rem;text-overflow:ellipsis}
+ .album-select:after{right:.93rem;width:.44rem;height:.44rem;top:calc(50% - .32rem)}
+ .photo-catalog.showing .catalog-header{grid-template-columns:max-content minmax(0,1fr)}
+ .photo-catalog.showing .album-select{justify-self:end;min-width:0}
+ .catalog-header .text-btn,.album-strip .text-btn{font-size:.92rem;gap:.15rem}
+ .album-strip{padding:.9rem 0 1rem;gap:.6rem}
+ .album-strip h2,.album-strip h3{font-size:1.42rem;display:block;overflow-wrap:anywhere}
+ .album-total{font-size:.9rem;margin-top:.28rem}
+ .album-full{margin-top:1.9rem}
+ .full-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.56rem}
+ .full-grid .photo{border-radius:.65rem;aspect-ratio:1.2}
+ .album-bottom,.moments .album-end{margin-top:1rem}
+ .viewer figure img{min-width:0;max-height:60svh}
+}
+@media(max-width:25rem){
+ .catalog-header .btn .icon{display:none}
+ .catalog-header .btn{padding-inline:.69rem;font-size:.82rem}
+ .catalog-header .album-select select{font-size:.84rem;padding-left:.72rem}
+}
+@media(max-width:22rem){
+ .catalog-header,.photo-catalog.showing .catalog-header{display:flex;align-items:stretch;flex-direction:column}
+ .photo-catalog.showing #album-back{align-self:flex-start}
+ .album-directory{column-gap:.6rem}
+ .album-cover-title h3{font-size:1.05rem}
+}
+@media(max-height:31rem){
+ .album-strip{position:static}
+ .viewer figure img{max-height:49svh}
+}
+@media(prefers-reduced-motion:reduce){.album-cover img,.album-cover .icon,.full-grid .photo img{transition:none}}
+.destination-grid{margin-top:0;padding-bottom:clamp(2rem,4vw,4rem);background:var(--pale)}
+.destination-grid .album-strip{background:var(--pale)}
+.band:has(.destination-grid) .moments{padding-bottom:2.2rem}
+.foot-grid a:focus-visible{outline-offset:2px}
