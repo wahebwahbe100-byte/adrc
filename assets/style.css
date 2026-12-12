@@ -639,3 +639,16 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
  .contact-info .channel span{font-size:.96rem;line-height:1.55}
  .contact-info .channel b{font-size:1.08rem}
 }
+
+/* Startseite: Das längste Reiseziel passt auch auf schmale Displays. */
+.home .hero-content{max-width:100%}
+.home .hero-copy .intro{text-wrap:balance}
+.home .hero-copy h1 span{white-space:nowrap}
+.home .hero-actions .yellow{min-width:12.75rem}
+@media (max-width:43rem){
+ .home .hero-copy h1 em{font-size:min(1.15em,15.4vw)}
+ .home .hero-actions .yellow{min-width:10.4rem}
+}
+@media (max-width:23rem){
+ .home .hero .hero-actions .yellow{min-width:9.55rem}
+}

@@ -53,11 +53,32 @@
   if (hero) {
     const slides = all('.slide', hero);
     const marks = all('[data-slide]', hero);
+    const copy = one('.hero-copy', hero);
+    const tripLink = one('.hero-actions .yellow', hero);
+    const booking = one('.head-book', header);
     let at = 0;
+    let animation;
+    function updateCopy(active) {
+      one('.eyebrow', copy).textContent = active.label;
+      one('h1 span', copy).textContent = active.lead;
+      one('h1 em', copy).textContent = active.title + '.';
+      one('.intro', copy).textContent = active.intro;
+      tripLink.href = active.page;
+      tripLink.setAttribute('aria-label', active.action + ' · ' + active.title);
+      one('span', tripLink).textContent = active.action;
+      if (animation) animation.cancel();
+      if (copy.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        animation = copy.animate([
+          { opacity: 0.32, transform: 'translateY(5px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ], { duration: 330, easing: 'ease-out' });
+      }
+    }
     // Bis das neue Motiv gezeichnet werden kann, bleibt die sichtbare Folie stehen.
     async function show(i) {
       const target = (i + slides.length) % slides.length;
       at = target;
+      if (slides[target].classList.contains('active')) return;
       const photo = one('img',slides[target]);
       photo.fetchPriority = 'high';
       if (photo.decode) {
@@ -70,12 +91,12 @@
           }
         }
       }
-      if (at !== target) return;
+      if (at !== target || slides[target].classList.contains('active')) return;
       slides.forEach((s,n) => s.classList.toggle('active', at === n));
       marks.forEach((button,n) => button.setAttribute('aria-pressed',String(at === n)));
       const active = slides[at].dataset;
       one('.location span',hero).textContent = active.place;
-      const booking = one('.head-book',header);
+      if (copy && tripLink) updateCopy(active);
       if (booking) {
         booking.href = 'buchung.html?reise=' + encodeURIComponent(active.trip);
         booking.setAttribute('aria-label','Buchen · ' + active.title);
