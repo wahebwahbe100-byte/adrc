@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reise buchen | ADRC</title>
+<meta name="description" content="Deine Reise mit dem ADRC in vier Schritten buchen. Wähle dein Reiseziel und prüfe alle Angaben vor dem Absenden.">
+<meta name="theme-color" content="#092b3c"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Reise buchen | ADRC"><meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE"><meta property="og:site_name" content="ADRC">
+<meta property="og:description" content="Deine Reise mit dem ADRC in vier Schritten buchen. Wähle dein Reiseziel und prüfe alle Angaben vor dem Absenden."><meta property="og:image" content="https://www.adrc.de/assets/hero/krabi.webp">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/buchung.css">
+<script src="assets/buchung.js" defer></script>
+</head><body class="booking-page">
+<a href="#inhalt" class="skip">Zum Inhalt</a>
+<header id="kopf"><div class="wrap head-row"><div class="brand"><a class="brand-home" href="index.html" aria-label="ADRC – Startseite"><img width="459" height="101" src="assets/adrc.gif" alt="ADRC"></a></div><nav aria-label="Hauptmenü" id="menue"><a href="index.html">Startseite</a><a href="reisen.html">Reisen</a><a href="html/antrag.html">Reisearchiv</a><a href="galerie.html">Galerie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav>
+<div class="head-actions"><a class="btn yellow head-book" href="#booking-flow" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-12.5 5.3L11 17.7l4.8-4.9"/></svg><span>Buchen</span></a>
+<button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menue"><svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div></div></header>
+<a class="wa-float" href="https://wa.me/4916099281662" target="_blank" rel="noopener noreferrer" aria-label="ADRC über WhatsApp kontaktieren" title="WhatsApp"><svg class="icon i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 11.8a9.5 9.5 0 0 1-14.1 8.3l-5 1.4 1.4-4.9a9.5 9.5 0 1 1 17.7-4.8Z"/><path fill="currentColor" stroke="none" d="M8.2 7.1c.2-.2.5-.2 1-.2.3 0 .4.2.6.5l.9 2c.1.3.1.6-.2.9l-.7.8c-.2.2-.1.4 0 .6.9 1.5 2 2.2 3.2 2.8.3.1.5.1.7-.1l1-1.2c.2-.2.4-.2.7-.1l2.1 1c.3.2.4.3.3.7-.1 1.3-.9 2.3-2.7 2.4-1.1.1-3.6-1-5.3-2.5-2-1.9-3-3.8-3-5.1 0-1 .6-2 1.4-2.5Z"/></svg></a><main id="inhalt">
+<section class="subhero booking-cover">
+<picture class="travel-visual"><source media="(max-width: 43rem)" srcset="assets/hero/krabi-mobil.webp"><img class="sub-photo panorama krabi" src="assets/hero/krabi.webp" width="1962" height="801" alt="" fetchpriority="high"></picture>
+<div class="wrap"><p class="eyebrow">ADRC · Buchungsformular</p>
+<h1>Reise buchen</h1>
+<p>In vier Schritten zur verbindlichen Buchung.</p></div>
+</section>
+<div class="wrap booking-wrap">
+<noscript><p>Für die Buchung ohne JavaScript öffne bitte das <a class="text-btn" href="https://www.dw-formmailer.de/forms.php?f=8109_113491">Originalformular bei DWFormmailer</a>.</p></noscript>
+<div id="booking-flow" hidden>
+<ol class="steps" aria-label="Buchungsfortschritt">
+<li><button type="button" aria-current="step"><span>1</span>Reise</button></li>
+<li><button type="button" disabled><span>2</span>Deine Daten</button></li>
+<li><button type="button" disabled><span>3</span>Dokumente</button></li>
+<li><button type="button" disabled><span>4</span>Abschluss</button></li>
+</ol>
+<div class="booking-layout">
+<form id="buchung" name="dwmailer" action="https://www.dw-formmailer.de/cgi-bin/dwmailer/dwmailer.pl" method="post" enctype="multipart/form-data" accept-charset="UTF-8" novalidate>
+<input type="hidden" name="page_tv_2" value="äöü" />
+<input type="hidden" name="pflicht" value="reise_auswahl,solo_paar,preis,name,vorname,Straße_Nr,PLZ,Ort,Land,absender_geburtstag,email,absender_mail_wiederholt,telefon,zahlung_,perso_Nr,datei_upload,datei_upload_2,absender_AGB,verbindlichkeit,EU651a5,absender_Einwilligung_Datenspeicherung" />
+<input type="hidden" name="empfaenger_mail" value="b3JnQGFkcmMuZGU=" />
+<input type="hidden" name="empfaenger_name" value="ADRC" />
+<input type="hidden" name="betreff" value="+++ ADRC - BUCHUNG +++" />
+<input type="hidden" name="language" value="de" />
+<label hidden>CX Name<input type="text" name="absender_cx_name" autocomplete="off" tabindex="-1"></label>
+<section class="panel" aria-labelledby="heading-1">
+<div class="panel-head"><h2 id="heading-1" tabindex="-1">Deine Reise</h2><small>* Pflichtfelder</small></div>
+<label for="ziel">Reiseziel <i>*</i></label>
+<div class="pick with-icon">
+<svg class="outline" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+<select id="ziel" name="reise_auswahl" required>
+<option value="">Bitte auswählen</option>
+<optgroup label="Unsere Reisen">
+<option value="THAI 2027" data-route="thai" data-price="1949" data-country="Thailand" data-picture="krabi" data-start="2027-01-16" data-dates="16.01. – 06.02.2027">Thailand 2027</option>
+<option value="KROATIEN 2027 - PIRATENSCHIFF" data-route="kroatien" data-price="1399" data-country="Kroatien" data-picture="dalmatien" data-start="2027-07-03" data-dates="03.07. – 10.07.2027">Kroatien 2027</option>
+<option value="KENIA" data-route="kenia" data-price="2499" data-country="Kenia" data-picture="diani" data-start="2026-11-18" data-dates="18.11. – 29.11.2026">Kenia</option>
+<option value="GRAN CANARIA" data-route="gran-canaria" data-price="999" data-country="Gran Canaria" data-picture="mogan" data-start="2026-05-13" data-dates="13.05. – 23.05.2026">Gran Canaria</option>
+</optgroup>
+<optgroup label="Weitere Reisen">
+<option value="SRI LANKA 2027">Sri Lanka 2027</option>
+<option value="PDI 2027">PDI 2027</option>
+<option value="CDA 2027">CDA 2027</option>
+<option value="MALLORCA 2027">Mallorca 2027</option>
+<option value="CARIBIC CRUISE">Karibik-Kreuzfahrt</option>
+<option value="HURGHADA NIKO">Hurghada Niko</option>
+</optgroup>
+<optgroup label="Kontakt ohne Buchung">
+<option data-contact="group" value="WHATSAPP ADRC-GRUPPE AUFNAHME">Aufnahme in die ADRC-WhatsApp-Gruppe</option>
+<option data-contact="ask" value="ANFRAGE / KEINE BUCHNUNG">Unverbindliche Anfrage</option>
+</optgroup>
+</select></div>
+<div id="contact-option" hidden role="status"><h3></h3><p></p><a class="btn yellow" href="kontakt.html#anfrage">Zur Anfrage</a></div>
+<div id="travel-fields">
+<div id="journey-dates" class="trip-date" hidden>
+<svg class="outline" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18M8 14h.1m3.9 0h.1m3.9 0h.1m-8.1 3.4h.1m3.9 0h.1"/></svg>
+<span></span></div>
+<div class="new-departure" hidden>
+<p>Der angezeigte Reisetermin ist vorbei. <a id="ask-date" href="kontakt.html#anfrage">Nächsten Termin anfragen</a></p>
+<label for="departure">Vom Club bestätigter Reisebeginn <i>*</i></label>
+<input id="departure" type="date" disabled aria-describedby="date-hint">
+<p id="date-hint">Trage hier nur ein neues, bereits vereinbartes Datum ein.</p>
+</div>
+<fieldset class="space"><legend>Anmeldung <i>*</i></legend>
+<div class="participants">
+<label><input type="radio" name="solo_paar" value="EINZEL-ANMELDUNG SOLO" required><svg class="outline" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4.5 21v-2a6 6 0 0 1 6-5h3a6 6 0 0 1 6 5v2"/></svg>Allein</label>
+<label><input type="radio" name="solo_paar" value="PAAR-ANMELDUNG (BEIDE EINZELN)" required><svg class="outline" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3.7"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 3.5a3.7 3.7 0 0 1 0 7.1M18 14a6 6 0 0 1 4 6v1"/></svg>Als Paar</label>
+<label><input type="radio" name="solo_paar" value="GEPÄCK ZUSATZ" required><svg class="outline" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="3"/><path d="M9 6V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M8 10v6m8-6v6M7 20v2m10-2v2"/></svg>Zusatzgepäck</label>
+</div>
+<p class="hint" id="pair-note" hidden>Bitte meldet euch beide einzeln an. Trage hier nur deinen eigenen Reisepreis ein.</p>
+</fieldset>
+<div class="double space">
+<div><label for="price">Reisepreis <i>*</i></label><div class="money"><input id="price" type="text" inputmode="decimal" name="preis" autocomplete="off" placeholder="0,00" maxlength="14" required aria-describedby="price-help"><span>€</span></div></div>
+<label>Gutscheincode <small>(optional)</small><input type="text" name="gutscheinNr" maxlength="20" placeholder="Code eingeben" autocomplete="off"></label>
+</div>
+<p id="price-help" class="hint" aria-live="polite">Trage den Preis ein, den dir der Club bestätigt hat.</p>
+<p id="coupon-note" class="hint" hidden>Der Code wird zur Prüfung mitgesendet. Hier wird kein Rabatt abgezogen.</p>
+<input type="hidden" disabled="disabled" name="dw_sum_ep_17" value="axFUDQACFw04aESZD0RediqpclI5o9iexH6ahfFkpMNYSCZen/j4LNxMwd6vO4VQ" />
+<input type="hidden" disabled="disabled" name="dw_sum_ep_17" value="axFUDQACFx+l24EfVsAuIV8jX7CCMPjD64Vr4Ef4mL1uiJfRUdjEDvpYauxx/TIx" />
+<input type="hidden" disabled="disabled" name="dw_sum_ep_17" value="axFUDQACFyopw0xWvpBji+mcwSaLUHsp+rKAAL5LZZVeGO+zbcunVvu2l4DJp4oi" />
+<input type="hidden" name="Produkt_17" value="Gutschein" />
+<input id="ep_17" type="hidden" name="Einzelpreis_17" value="" class="pfix2" />
+<input type="hidden" name="dw_sum" id="dw_sum_17" value="0" />
+<input type="hidden" name="Gutschein" value="0.00">
+</div>
+</section>
+<section class="panel" aria-labelledby="heading-2" hidden>
+<div class="panel-head"><h2 id="heading-2" tabindex="-1">Deine Daten</h2><small>* Pflichtfelder</small></div>
+<p class="explain">Schreib deinen Namen so, wie er im Reisedokument steht.</p>
+<div class="double">
+<label>Vorname <i>*</i><input name="vorname" autocomplete="given-name" required></label>
+<label>Nachname <i>*</i><input name="name" autocomplete="family-name" required></label>
+</div>
+<div class="double space">
+<fieldset><legend>Geburtsdatum <i>*</i></legend>
+<div class="date-row"><input aria-label="Geburtstag" name="absender_geburtstag" autocomplete="bday-day" inputmode="numeric" placeholder="TT" maxlength="2" required><input aria-label="Geburtsmonat" name="absender_geburtstag" autocomplete="bday-month" inputmode="numeric" placeholder="MM" maxlength="2" required><input aria-label="Geburtsjahr" name="absender_geburtstag" autocomplete="bday-year" inputmode="numeric" placeholder="JJJJ" maxlength="4" required></div></fieldset>
+<label>Land <i>*</i><span class="pick"><select required name="Land" autocomplete="country-name"><option value="">Bitte wählen</option>
+<option value="Afghanistan">Afghanistan</option><option value="Ägypten">Ägypten</option><option value="Åland">Åland</option><option value="Albanien">Albanien</option><option value="Algerien">Algerien</option><option value="Amerikanisch-Samoa">Amerikanisch-Samoa</option><option value="Amerikanische Jungferninseln">Amerikanische Jungferninseln</option><option value="Andorra">Andorra</option><option value="Angola">Angola</option><option value="Anguilla">Anguilla</option><option value="Antarktis">Antarktis</option><option value="Antigua und Barbuda">Antigua und Barbuda</option><option value="Äquatorialguinea">Äquatorialguinea</option><option value="Argentinien">Argentinien</option><option value="Armenien">Armenien</option><option value="Aruba">Aruba</option><option value="Ascension">Ascension</option><option value="Aserbaidschan">Aserbaidschan</option><option value="Äthiopien">Äthiopien</option><option value="Australien">Australien</option><option value="Bahamas">Bahamas</option><option value="Bahrain">Bahrain</option><option value="Bangladesch">Bangladesch</option><option value="Barbados">Barbados</option><option value="Belarus (Weißrussland)">Belarus (Weißrussland)</option><option value="Belgien">Belgien</option><option value="Belize">Belize</option><option value="Benin">Benin</option><option value="Bermuda">Bermuda</option><option value="Bhutan">Bhutan</option><option value="Bolivien">Bolivien</option><option value="Bosnien und Herzegowina">Bosnien und Herzegowina</option><option value="Botswana">Botswana</option><option value="Bouvetinsel">Bouvetinsel</option><option value="Brasilien">Brasilien</option><option value="Britische Jungferninseln">Britische Jungferninseln</option><option value="Britisches Territorium">Britisches Territorium</option><option value="Brunei Darussalam">Brunei Darussalam</option><option value="Bulgarien">Bulgarien</option><option value="Burkina Faso">Burkina Faso</option><option value="Burma (jetzt Myanmar)">Burma (jetzt Myanmar)</option><option value="Burundi">Burundi</option><option value="Ceuta Melilla">Ceuta Melilla</option><option value="Chile">Chile</option><option value="China, Volksrepublik">China, Volksrepublik</option><option value="Clipperton">Clipperton</option><option value="Cookinseln">Cookinseln</option><option value="Costa Rica">Costa Rica</option><option value="Côte d'Ivoire (Elfenbeinküste)">Côte d'Ivoire (Elfenbeinküste)</option><option value="Dänemark">Dänemark</option><option selected="selected" value="Deutschland">Deutschland</option><option value="Diego Garcia">Diego Garcia</option><option value="Dominica">Dominica</option><option value="Dominikanische Republik">Dominikanische Republik</option><option value="Dschibuti">Dschibuti</option><option value="Ecuador">Ecuador</option><option value="El Salvador">El Salvador</option><option value="Eritrea">Eritrea</option><option value="Estland">Estland</option><option value="Europäische Gemeinschaft">Europäische Gemeinschaft</option><option value="Europäische Union">Europäische Union</option><option value="Falklandinseln">Falklandinseln</option><option value="Färöer">Färöer</option><option value="Fidschi">Fidschi</option><option value="Finnland">Finnland</option><option value="Frankreich">Frankreich</option><option value="Französisch-Guayana">Französisch-Guayana</option><option value="Französisch-Polynesien">Französisch-Polynesien</option><option value="Franz. Süd- und Antarktisgebiete">Franz. Süd- und Antarktisgebiete</option><option value="Gabun">Gabun</option><option value="Gambia">Gambia</option><option value="Georgien">Georgien</option><option value="Ghana">Ghana</option><option value="Gibraltar">Gibraltar</option><option value="Grenada">Grenada</option><option value="Griechenland">Griechenland</option><option value="Grönland">Grönland</option><option value="Guadeloupe">Guadeloupe</option><option value="Guam">Guam</option><option value="Guatemala">Guatemala</option><option value="Guernsey (Kanalinsel)">Guernsey (Kanalinsel)</option><option value="Guinea">Guinea</option><option value="Guinea-Bissau">Guinea-Bissau</option><option value="Guyana">Guyana</option><option value="Haiti">Haiti</option><option value="Heard- und McDonald-Inseln">Heard- und McDonald-Inseln</option><option value="Honduras">Honduras</option><option value="Hongkong">Hongkong</option><option value="Indien">Indien</option><option value="Indonesien">Indonesien</option><option value="Insel Man">Insel Man</option><option value="Irak">Irak</option><option value="Iran">Iran</option><option value="Irland">Irland</option><option value="Island">Island</option><option value="Israel">Israel</option><option value="Italien">Italien</option><option value="Jamaika">Jamaika</option><option value="Japan">Japan</option><option value="Jemen">Jemen</option><option value="Jersey (Kanalinsel)">Jersey (Kanalinsel)</option><option value="Jordanien">Jordanien</option><option value="Kaimaninseln">Kaimaninseln</option><option value="Kambodscha">Kambodscha</option><option value="Kamerun">Kamerun</option><option value="Kanada">Kanada</option><option value="Kanarische Inseln">Kanarische Inseln</option><option value="Kap Verde">Kap Verde</option><option value="Kasachstan">Kasachstan</option><option value="Katar">Katar</option><option value="Kenia">Kenia</option><option value="Kirgisistan">Kirgisistan</option><option value="Kiribati">Kiribati</option><option value="Kokosinseln">Kokosinseln</option><option value="Kolumbien">Kolumbien</option><option value="Komoren">Komoren</option><option value="Kongo">Kongo</option><option value="Republik Kongo">Republik Kongo</option><option value="Korea (Nordkorea)">Korea (Nordkorea)</option><option value="Korea (Südkorea)">Korea (Südkorea)</option><option value="Kroatien">Kroatien</option><option value="Kuba">Kuba</option><option value="Kuwait">Kuwait</option><option value="Laos">Laos</option><option value="Lesotho">Lesotho</option><option value="Lettland">Lettland</option><option value="Libanon">Libanon</option><option value="Liberia">Liberia</option><option value="Libyen">Libyen</option><option value="Liechtenstein">Liechtenstein</option><option value="Litauen">Litauen</option><option value="Luxemburg">Luxemburg</option><option value="Macao">Macao</option><option value="Madagaskar">Madagaskar</option><option value="Malawi">Malawi</option><option value="Malaysia">Malaysia</option><option value="Malediven">Malediven</option><option value="Mali">Mali</option><option value="Malta">Malta</option><option value="Marokko">Marokko</option><option value="Marshallinseln">Marshallinseln</option><option value="Martinique">Martinique</option><option value="Mauretanien">Mauretanien</option><option value="Mauritius">Mauritius</option><option value="Mayotte">Mayotte</option><option value="Mazedonien">Mazedonien</option><option value="Mexiko">Mexiko</option><option value="Mikronesien">Mikronesien</option><option value="Moldawien">Moldawien</option><option value="Monaco">Monaco</option><option value="Mongolei">Mongolei</option><option value="Montenegro">Montenegro</option><option value="Montserrat">Montserrat</option><option value="Mosambik">Mosambik</option><option value="Myanmar (Burma)">Myanmar (Burma)</option><option value="Namibia">Namibia</option><option value="Nauru">Nauru</option><option value="Nepal">Nepal</option><option value="Neukaledonien">Neukaledonien</option><option value="Neuseeland">Neuseeland</option><option value="Neutrale Zone (Saudi-Arabien und Irak)">Neutrale Zone (Saudi-Arabien und Irak)</option><option value="Nicaragua">Nicaragua</option><option value="Niederlande">Niederlande</option><option value="Niederländische Antillen">Niederländische Antillen</option><option value="Niger">Niger</option><option value="Nigeria">Nigeria</option><option value="Niue">Niue</option><option value="Nördliche Marianen">Nördliche Marianen</option><option value="Norfolkinsel">Norfolkinsel</option><option value="Norwegen">Norwegen</option><option value="Oman">Oman</option><option value="Österreich">Österreich</option><option value="Osttimor">Osttimor</option><option value="Pakistan">Pakistan</option><option value="Palästinensische Autonomiegebiete">Palästinensische Autonomiegebiete</option><option value="Palau">Palau</option><option value="Panama">Panama</option><option value="Papua-Neuguinea">Papua-Neuguinea</option><option value="Paraguay">Paraguay</option><option value="Peru">Peru</option><option value="Philippinen">Philippinen</option><option value="Pitcairninseln">Pitcairninseln</option><option value="Polska">Polska</option><option value="Portugal">Portugal</option><option value="Puerto Rico">Puerto Rico</option><option value="Réunion">Réunion</option><option value="Ruanda">Ruanda</option><option value="Rumänien">Rumänien</option><option value="Russische Föderation">Russische Föderation</option><option value="Salomonen">Salomonen</option><option value="Saint-Barthélemy">Saint-Barthélemy</option><option value="Saint-Martin (franz. Teil)">Saint-Martin (franz. Teil)</option><option value="Sambia">Sambia</option><option value="Samoa">Samoa</option><option value="San Marino">San Marino</option><option value="São Tomé und Príncipe">São Tomé und Príncipe</option><option value="Saudi-Arabien">Saudi-Arabien</option><option value="Schweden">Schweden</option><option value="Schweiz">Schweiz</option><option value="Senegal">Senegal</option><option value="Serbien">Serbien</option><option value="Seychellen">Seychellen</option><option value="Sierra Leone">Sierra Leone</option><option value="Simbabwe">Simbabwe</option><option value="Singapur">Singapur</option><option value="Slowakei">Slowakei</option><option value="Slowenien">Slowenien</option><option value="Somalia">Somalia</option><option value="Spanien">Spanien</option><option value="Sri Lanka">Sri Lanka</option><option value="St. Helena">St. Helena</option><option value="St. Kitts und Nevis">St. Kitts und Nevis</option><option value="St. Lucia">St. Lucia</option><option value="Saint-Pierre und Miquelon">Saint-Pierre und Miquelon</option><option value="St. Vincent und die Grenadinen">St. Vincent und die Grenadinen</option><option value="Südafrika">Südafrika</option><option value="Sudan">Sudan</option><option value="Südgeorgien">Südgeorgien</option><option value="Suriname">Suriname</option><option value="Svalbard und Jan Mayen">Svalbard und Jan Mayen</option><option value="Swasiland">Swasiland</option><option value="Syrien, Arabische Republik">Syrien, Arabische Republik</option><option value="Tadschikistan">Tadschikistan</option><option value="Republik China (Taiwan)">Republik China (Taiwan)</option><option value="Tansania">Tansania</option><option value="Thailand">Thailand</option><option value="Togo">Togo</option><option value="Tokelau">Tokelau</option><option value="Tonga">Tonga</option><option value="Trinidad und Tobago">Trinidad und Tobago</option><option value="Tristan da Cunha">Tristan da Cunha</option><option value="Tschad">Tschad</option><option value="Tschechische Republik">Tschechische Republik</option><option value="Tunesien">Tunesien</option><option value="Türkei">Türkei</option><option value="Turkmenistan">Turkmenistan</option><option value="Turks- und Caicosinseln">Turks- und Caicosinseln</option><option value="Tuvalu">Tuvalu</option><option value="Russische Föderation">Russische Föderation</option><option value="Uganda">Uganda</option><option value="Ukraine">Ukraine</option><option value="Ungarn">Ungarn</option><option value="United States Minor Outlying Islands">United States Minor Outlying Islands</option><option value="Uruguay">Uruguay</option><option value="Usbekistan">Usbekistan</option><option value="Vanuatu">Vanuatu</option><option value="Vatikanstadt">Vatikanstadt</option><option value="Venezuela">Venezuela</option><option value="Vereinigte Arabische Emirate">Vereinigte Arabische Emirate</option><option value="United-States">United-States</option><option value="United-Kingdom">United-Kingdom</option><option value="Vietnam">Vietnam</option><option value="Wallis und Futuna">Wallis und Futuna</option><option value="Weihnachtsinsel">Weihnachtsinsel</option><option value="Westsahara">Westsahara</option><option value="Republik Kongo">Republik Kongo</option><option value="Zentralafrikanische Republik">Zentralafrikanische Republik</option><option value="Zypern">Zypern</option></select></span></label>
+</div>
+<div class="double street space">
+<label>Straße <i>*</i><input name="Straße_Nr" required autocomplete="address-line1"></label>
+<label>Hausnummer <i>*</i><input name="Straße_Nr" required autocomplete="address-line2"></label>
+</div>
+<div class="double town space">
+<label>PLZ <i>*</i><input name="PLZ" autocomplete="postal-code" maxlength="12" required></label>
+<label>Wohnort <i>*</i><input name="Ort" autocomplete="address-level2" required></label>
+</div>
+<h3>Kontakt</h3>
+<div class="double">
+<label>E-Mail-Adresse <i>*</i><input type="email" name="email" autocomplete="email" maxlength="100" required></label>
+<label>E-Mail wiederholen <i>*</i><input type="email" name="absender_mail_wiederholt" maxlength="100" autocomplete="off" required></label>
+</div>
+<div class="double space">
+<label>Mobiltelefon <i>*</i><input type="tel" name="telefon" autocomplete="tel" maxlength="100" required></label>
+<label class="tick whats"><input type="checkbox" name="whatsapp" value="ON">Über WhatsApp erreichbar</label>
+</div>
+<label class="space">Mitreisende Person <small>(optional)</small><input name="partner" maxlength="100" placeholder="Vor- und Nachname"></label>
+<label class="space">Kommentar <small>(optional)</small><textarea name="kommentar" maxlength="2500" rows="3" placeholder="Wünsche oder Hinweise für den Club"></textarea></label>
+<small class="counter">0 / 2500</small>
+</section>
+<section class="panel" aria-labelledby="heading-3" hidden>
+<div class="panel-head"><h2 id="heading-3" tabindex="-1">Dokumente</h2><small>* Pflichtfelder</small></div>
+<p class="explain">Halte die Vorder- und Rückseite deines Personalausweises bereit. Deine Dateien werden erst mit der Buchung übertragen.</p>
+<label>Personalausweis <i>*</i><span class="pick"><select name="perso_Nr" id="perso" required autocomplete="off">
+<option value="">Ausweisversion wählen</option>
+<option value="Personalausweis_alt">Alte Version bis Oktober 2010</option>
+<option value="Personalausweis_neu">Version ab November 2010</option>
+<option value="Personalausweis_neu2">Version ab August 2021</option>
+</select></span></label>
+<fieldset id="id-parts" class="space" hidden><legend>Ausweisnummer und Prüfzeichen <i>*</i></legend><p class="hint">Übertrage die Zeichenblöcke aus der maschinenlesbaren Zone in der angegebenen Reihenfolge. Lass die Trennzeichen „&lt;“ weg.</p><div id="blocks"></div></fieldset>
+<h3>Unterlagen hochladen</h3>
+<p class="explain">Je Datei weniger als 5 MB. Möglich sind JPG, PNG und PDF.</p>
+<div class="double files">
+<label>Vorderseite <i>*</i><input type="file" name="datei_upload" accept=".jpg,.jpeg,.png,.pdf" required></label>
+<label>Rückseite <i>*</i><input type="file" name="datei_upload_2" accept=".jpg,.jpeg,.png,.pdf" required></label>
+<label>Reisepass <small>(außerhalb der EU)</small><input type="file" name="datei_upload_3" accept=".jpg,.jpeg,.png,.pdf"></label>
+<label>Aktuelles Foto <small>(optional)</small><input type="file" name="datei_upload_4" accept=".jpg,.jpeg,.png,.pdf"></label>
+</div>
+<p class="hint">Bei Fragen zu anderen Ausweisdokumenten wende dich bitte <a href="kontakt.html" target="_blank" rel="noopener">an den Club</a>.</p>
+</section>
+<section class="panel" aria-labelledby="heading-4" hidden>
+<div class="panel-head"><h2 id="heading-4" tabindex="-1">Buchung prüfen</h2><small>* Pflichtfelder</small></div>
+<p class="explain">Prüfe deine Angaben vor dem Absenden. Du kannst jeden Schritt noch bearbeiten.</p>
+<div class="review">
+<div><button type="button" class="edit" data-edit="0" aria-label="Reise bearbeiten">Ändern</button><b>Reise</b><p></p></div>
+<div><button type="button" class="edit" data-edit="1" aria-label="Deine Daten bearbeiten">Ändern</button><b>Deine Daten</b><p></p></div>
+<div><button type="button" class="edit" data-edit="2" aria-label="Dokumente bearbeiten">Ändern</button><b>Dokumente</b><p></p></div>
+</div>
+<h3>Zahlungsart <i>*</i></h3>
+<label class="tick"><input type="radio" name="zahlung_" value="BANKÜBERWEISUNG IN ECHTZEIT" required>Echtzeitüberweisung nach Bestätigung</label>
+<h3>Reisebedingungen</h3>
+<div class="terms">
+<label class="tick"><input type="checkbox" name="absender_AGB" value="Ja, stimme zu" required><span>Ich habe die <a target="_blank" rel="noopener noreferrer" href="https://www.adrc.de/html/wirueberuns.html">AGB des ADRC</a> gelesen und akzeptiere sie. <i>*</i></span></label>
+<label class="tick"><input type="checkbox" name="verbindlichkeit" value="ON" required><span>Ich buche die Reise verbindlich und zahle sofort nach der Bestätigung. <i>*</i></span></label>
+<label class="tick"><input type="checkbox" name="EU651a5" value="ON" required><span>Ich habe den Hinweis des ADRC zum Pauschalreiserecht in den <a href="https://www.adrc.de/html/wirueberuns.html" target="_blank" rel="noopener noreferrer">Reisebedingungen</a> gelesen (Richtlinie 90/314/EWG und § 651a Abs. 5 BGB). <i>*</i></span></label>
+<label class="tick"><input type="checkbox" name="absender_Einwilligung_Datenspeicherung" value="Ja, stimme zu" required><span>Ich willige ein, dass der Club meine Angaben dauerhaft speichert, um mich zu kontaktieren und Rückfragen zuzuordnen. Ich kann diese Einwilligung jederzeit für die Zukunft per E-Mail an <a href="mailto:org@adrc.de">org@adrc.de</a> widerrufen. <i>*</i></span></label>
+</div>
+<div class="sign-head"><h3>Unterschrift <i>*</i></h3><button class="edit" type="button" id="clear-sign">Löschen</button></div>
+<p class="hint" id="sign-help">Unterschreibe hier mit der Maus, einem Stift oder dem Finger.</p>
+<canvas id="signature" aria-label="Unterschriftsfeld" tabindex="0" aria-describedby="sign-help" width="1200" height="360"></canvas>
+<input type="hidden" name="page_signature">
+<h3>Sicherheitscode <i>*</i></h3>
+<div class="captcha">
+<img id="captcha-img" alt="Sicherheitscode von DWFormmailer" width="150" height="50">
+<input name="captcha_code_number" aria-label="Sicherheitscode" maxlength="5" autocomplete="off" required placeholder="Code eingeben">
+</div>
+<div class="captcha-tools"><button type="button" id="reload-code" class="edit">Neu laden</button><button type="button" id="play-code" class="edit">Code anhören</button></div>
+<p id="captcha-info" role="status" class="hint"></p>
+<p class="privacy">Beim Absenden gehen deine Angaben, Dokumente und Unterschrift direkt an DWFormmailer für den ADRC. <a href="datenschutz.html#reisebuchung" target="_blank" rel="noopener">Datenschutz</a></p>
+</section>
+<p id="error" role="alert" hidden></p>
+<div class="form-buttons">
+<button class="btn line" type="button" id="prev" hidden>Zurück</button>
+<button class="btn yellow" type="button" id="next"><span>Weiter</span><svg class="outline" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button class="btn yellow" id="send" type="submit" hidden>Zahlungspflichtig buchen</button>
+</div>
+<p role="status" id="send-info" hidden></p>
+</form>
+<aside class="booking-side" aria-label="Überblick">
+<div class="ticket">
+<div class="ticket-top">
+<svg class="outline" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 2 2 6-3 5 6 2-1-2-9 5-5c3-3 0-6-3-3l-5 5-9-2-1 2 6 5-3 3-3-1z"/></svg>Deine Buchung
+</div>
+<dl>
+<div><dt>Reiseziel</dt><dd id="out-trip">Noch offen</dd></div>
+<div id="out-date" hidden><dt>Zeitraum</dt><dd></dd></div>
+<div><dt>Anmeldung</dt><dd id="out-kind">Noch offen</dd></div>
+</dl>
+<div class="total"><span>Reisepreis</span><strong id="out-price">–</strong></div>
+</div>
+<div class="assistance">
+<h3>Fragen zur Buchung?</h3>
+<p>Wenn du dich erst informieren möchtest, kannst du uns unverbindlich schreiben.</p>
+<a class="text-btn" href="kontakt.html#anfrage">Kontakt aufnehmen <span aria-hidden="true">→</span></a>
+</div>
+</aside>
+</div>
+<div class="form-options"><a href="https://www.dw-formmailer.de/forms.php?f=8109_113491" target="_blank" rel="noopener noreferrer">Originalformular bei DWFormmailer ↗</a>
+<div><button type="button" id="print-form">Drucken</button><button type="button" id="reset-form">Eingaben löschen</button></div></div>
+</div>
+</div>
+
+</main><footer><div class="wrap">
+<div class="foot-grid"><div><div class="brand"><a class="brand-home" href="index.html" aria-label="ADRC – Startseite"><img width="459" height="101" src="assets/adrc.gif" alt="ADRC"></a></div><p>Alternativer Deutscher Reise Club<br>Gruppenreisen für Erwachsene</p></div>
+<div><h3>Reiseziele</h3><a href="thailand.html">Thailand</a><a href="kroatien.html">Kroatien</a><a href="kenia.html">Kenia</a><a href="gran-canaria.html">Gran Canaria</a></div>
+<div><h3>Der Club</h3><a href="ueber-uns.html">Über uns</a><a href="html/antrag.html#mitgliedschaft">Mitgliedschaft</a><a href="galerie.html">Fotogalerie</a><a href="html/antrag.html">Reisearchiv</a><a href="ueber-uns.html#fragen">Häufige Fragen</a></div>
+<div><h3>Kontakt</h3><a class="addr" href="https://wa.me/4916099281662" target="_blank" rel="noopener noreferrer"><svg class="icon i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.8a8.6 8.6 0 0 1-12.8 7.5L3 20.6l1.3-4.5a8.6 8.6 0 1 1 16.2-4.3Z"/><path fill="currentColor" stroke="none" d="M8.2 7.1c.2-.2.5-.2 1-.2.3 0 .4.2.6.5l.9 2c.1.3.1.6-.2.9l-.7.8c-.2.2-.1.4 0 .6.9 1.5 2 2.2 3.2 2.8.3.1.5.1.7-.1l1-1.2c.2-.2.4-.2.7-.1l2.1 1c.3.2.4.3.3.7-.1 1.3-.9 2.3-2.7 2.4-1.1.1-3.6-1-5.3-2.5-2-1.9-3-3.8-3-5.1 0-1 .6-2 1.4-2.5Z"/></svg> +49 160 99281662</a><a class="addr" href="mailto:info@adrc.de"><svg class="icon i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3.3 6 8.7 6.7L20.7 6"/></svg> info@adrc.de</a><a href="kontakt.html">Reiseanfrage</a></div></div>
+<div class="foot-line"><span>© 2026 ADRC</span><a class="youtube" href="https://www.youtube.com/channel/UClV31If9DqqMf5SEixvAKmg/playlists" target="_blank" rel="noopener noreferrer" aria-label="ADRC auf YouTube – Playlists in neuem Tab öffnen" title="ADRC auf YouTube"><svg width="32" height="23" viewBox="0 0 32 23" aria-hidden="true"><path fill="#f03" d="M31.32 3.64A4.02 4.02 0 0 0 28.5.77C26 .08 16 .08 16 .08S6 .08 3.5.77A4.02 4.02 0 0 0 .68 3.64C0 6.17 0 11.5 0 11.5s0 5.33.68 7.86a4.02 4.02 0 0 0 2.82 2.87c2.5.69 12.5.69 12.5.69s10 0 12.5-.69a4.02 4.02 0 0 0 2.82-2.87C32 16.83 32 11.5 32 11.5s0-5.33-.68-7.86Z"/><path fill="#fff" d="M12.8 6.7v9.6l8.4-4.8z"/></svg><b>YouTube</b></a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></div></footer>
+</body></html>
