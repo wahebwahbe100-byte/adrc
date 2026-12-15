@@ -542,12 +542,13 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
   color:var(--ink);background:#d9f4fd;
 }
 .club-hero .club-water,.club-hero::before{
-  position:absolute;inset:0;width:100%;height:100%;
+  position:absolute;inset:0;pointer-events:none;
 }
-.club-hero .club-water{z-index:-2;object-fit:cover;object-position:center 74%}
+.club-hero .club-water{z-index:-2}
+.club-hero .club-water img{width:100%;height:100%;object-fit:cover}
 .club-hero::before{
   content:"";z-index:-1;
-  background:linear-gradient(to top,#e1faffb8 0%,#ddf8ff66 70%,#ddf8ff26);
+  background:linear-gradient(to bottom,#009bd410,#bdefff2b 56%,#e0f9ff55);
 }
 .club-hero .wrap{
   display:flex;align-items:center;justify-content:center;
@@ -557,7 +558,7 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
 #club-name{width:clamp(30rem,21.75rem + 19vw,40rem);line-height:1}
 #club-name img{
   width:100%;height:auto;
-  filter:drop-shadow(0 1px 1.5px #fff) drop-shadow(0 .3rem .6rem #07273724);
+  filter:drop-shadow(0 1px 1px #06364533) drop-shadow(0 .22rem .45rem #06364526);
 }
 .video-link{
   display:inline-flex;align-items:center;gap:.62rem;font-weight:700;
