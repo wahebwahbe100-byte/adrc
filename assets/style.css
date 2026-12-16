@@ -604,25 +604,19 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
  .hero-actions{text-shadow:none}
  .hero .intro{ text-shadow:0 1px 5px #031622a3}
 }
-/* Hochformat und Abstände für die Bildnavigation */
+/* Smartphone: Textblock wie im ersten Entwurf in der freien Bildfläche zentrieren. */
 @media(max-width:43rem){
  .home .hero{background:#052d40}
- .home .hero{--landmark:clamp(18.9rem,93vw,27rem)}
- .home .stage{min-height:0;padding:calc(var(--landmark) - var(--head)) 0 5.85rem}
- .home .scene{height:100%}
  .home .hero .panorama{object-position:center 42%}
  .home .hero .panorama.mogan{object-position:center 55%}
  .home .hero:after{
-  background:linear-gradient(180deg,#001c33ac,transparent 7.5rem),
-   linear-gradient(180deg,transparent calc(var(--landmark) - 5.7rem),#022337a8 var(--landmark),#032335ba 81%,#022034e3);
+   background:linear-gradient(180deg,#001c33ac,transparent 23%,#03233542 45%,#022034d4),
+              linear-gradient(90deg,#012137ad 0%,#0121377a 46%,#0121371a 100%);
  }
- .hero-content{ text-shadow:0 2px 6px #021b2c52}
- .home .hero .eyebrow{margin-bottom:.82rem}
- .home .hero h1{font-size:clamp(2.94rem,14.2vw,4.35rem);line-height:1.04}
- .home .hero .intro{font-size:clamp(1rem,4.25vw,1.1rem);line-height:1.42;margin:1.15rem 0 1.35rem;max-width:24em;text-shadow:0 1px 5px #071c2b85}
- .hero .hero-actions{text-shadow:none}
+ .home .hero-content{text-shadow:0 2px 6px #021b2c52}
+ .home .hero .intro{text-shadow:0 1px 5px #071c2b85}
+ .home .hero-actions{text-shadow:none}
  .home .hero-actions .ghost{min-width:6.4rem}
- .home .hero-foot{bottom:1.23rem}
  .home .hero-foot .circle{background:#04273c54}
  .home .hero-foot .circle:hover{color:white;background:#04273c8a}
  .home .location{margin-right:auto;min-width:0;text-wrap:pretty}
@@ -630,29 +624,9 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
 @media(min-width:30rem) and (max-width:43rem){
  .home .hero .panorama{object-position:center 38%}
  .home .hero .panorama.mogan{object-position:center 51%}
- .home .stage{padding-bottom:6.5rem}
 }
 @media(max-width:23rem){
  .home .hero .hero-actions .btn{min-width:0}
- .home .hero .intro{margin:1rem 0 1.2rem}
- .home .stage{padding-bottom:5.25rem}
- .home .hero-foot{bottom:.96rem}
-}
-@media(max-width:30rem) and (max-height:49.5rem) {
- .home .hero{--landmark:clamp(16rem,min(92vw,45svh),22rem)}
- .home .hero h1{font-size:clamp(2.75rem,min(14vw,6.99svh),3.45rem)}
- .home .hero .intro{margin:.8rem 0 1rem;font-size:1rem;line-height:1.36}
- .home .hero .eyebrow{margin-bottom:.55rem}
- .home .hero-actions .btn{min-height:2.9rem}
- .home .stage{padding-bottom:4.9rem}
- .home .hero-foot{bottom:.88rem}
-}
-@media(max-width:30rem) and (max-height:44.75rem) {
- .home .hero .eyebrow{display:none}
- .home .hero .intro{margin:.67rem 0 .85rem}
-}
-@media(max-width:22rem) and (max-height:42rem){
- .home .hero{--landmark:clamp(16rem,43svh,18.1rem)}
 }
 @media(max-width:76rem){
  .home .slide-tools{padding-right:clamp(0rem,calc(4.9rem - 5.5vw),2.6rem)}
@@ -672,6 +646,7 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
 .home .hero-actions .yellow{min-width:12.75rem}
 @media (max-width:43rem){
  .home .hero-copy h1 em{font-size:min(1.15em,15.4vw)}
+ .home .hero-copy h1 span{display:block}
  .home .hero-actions .yellow{min-width:10.4rem}
 }
 @media (max-width:23rem){
