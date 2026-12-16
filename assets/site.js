@@ -124,6 +124,12 @@
     const copy = one('.hero-copy', hero);
     const tripLink = one('.hero-actions .yellow', hero);
     const booking = one('.head-book', header);
+    const playback = one('.hero-playback', hero);
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const slideDelay = 3000;
+    let paused = reducedMotion.matches;
+    let inView = true;
+    let timer;
     let at = 0;
     let animation;
     function updateCopy(active) {
@@ -135,7 +141,7 @@
       tripLink.setAttribute('aria-label', active.action + ' · ' + active.title);
       one('span', tripLink).textContent = active.action;
       if (animation) animation.cancel();
-      if (copy.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      if (copy.animate && !reducedMotion.matches) {
         animation = copy.animate([
           { opacity: 0.32, transform: 'translateY(5px)' },
           { opacity: 1, transform: 'translateY(0)' }
@@ -170,9 +176,50 @@
         booking.setAttribute('aria-label','Buchen · ' + active.title);
       }
     }
-    marks.forEach((button,n) => button.addEventListener('click', () => show(n)));
-    all('[data-hero]', hero).forEach(button => button.addEventListener('click', () => show(at + Number(button.dataset.hero))));
-    gestures(hero, dir => show(at + dir));
+    function schedule() {
+      clearTimeout(timer);
+      // Das Ziel eines Reise- oder Buchungslinks darf beim Anklicken nicht wechseln.
+      const usingLink = [tripLink, booking].some(link => link && link.matches(':hover, :focus'));
+      if (paused || !inView || document.hidden || usingLink) return;
+      timer = setTimeout(() => selectSlide(at + 1), slideDelay);
+    }
+    function selectSlide(index) {
+      clearTimeout(timer);
+      show(index).then(schedule);
+    }
+    function setPaused(value) {
+      paused = value;
+      const label = paused ? 'Diashow starten' : 'Diashow anhalten';
+      playback.setAttribute('aria-label', label);
+      playback.title = label;
+      playback.classList.toggle('is-paused', paused);
+      copy.setAttribute('aria-live', paused ? 'polite' : 'off');
+      schedule();
+    }
+
+    marks.forEach((button,n) => button.addEventListener('click', () => selectSlide(n)));
+    all('[data-hero]', hero).forEach(button => button.addEventListener('click', () => selectSlide(at + Number(button.dataset.hero))));
+    gestures(hero, dir => selectSlide(at + dir));
+    if (playback && slides.length > 1) {
+      playback.hidden = false;
+      playback.addEventListener('click', () => setPaused(!paused));
+      reducedMotion.addEventListener('change', event => { if (event.matches) setPaused(true); });
+      document.addEventListener('visibilitychange', schedule);
+      for (const link of [tripLink, booking]) {
+        if (!link) continue;
+        for (const name of ['pointerenter', 'pointerleave', 'focus', 'blur']) {
+          link.addEventListener(name, schedule);
+        }
+      }
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(([entry]) => {
+          inView = entry.isIntersecting;
+          schedule();
+        });
+        observer.observe(hero);
+      }
+      setPaused(paused);
+    }
   }
 
   const today = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Berlin'}).format(new Date());

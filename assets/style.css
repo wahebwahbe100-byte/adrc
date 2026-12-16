@@ -678,6 +678,24 @@ select{appearance:none;padding-right:2.65rem;text-overflow:ellipsis}
  .home .hero .hero-actions .yellow{min-width:9.55rem}
 }
 
+/* Diashow: Bedienelemente und stabiler Textbereich beim Bildwechsel */
+.hero-playback .start-arrow,.hero-playback.is-paused .stop-bars{display:none}
+.hero-playback.is-paused .start-arrow{display:block}
+.home .hero-copy .intro{min-block-size:2lh}
+@media (max-width:57rem){
+  .home .hero-copy .intro{min-block-size:3lh}
+}
+@media (max-width:24rem){
+  .home .slide-tools{gap:.32rem}
+  .home .slide-tools .circle{width:2.5rem;height:2.5rem}
+  .home .location .icon{display:none}
+}
+@media (max-width:21rem){
+  .home .slide-tools{gap:.25rem;padding-right:calc(3.2rem + env(safe-area-inset-right,0px))}
+  .home .slide-tools .circle{width:2.35rem;height:2.35rem}
+  .home .location{font-size:.77rem}
+}
+
 /* YouTube-Kanal und Übersicht */
 .video-link{
   display:inline-flex;align-items:center;gap:.62rem;font-weight:700;
